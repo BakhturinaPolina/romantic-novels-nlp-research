@@ -51,8 +51,14 @@ def test_build_refined_frame_smoke():
 
 def test_write_refined_frame():
     w = CFG.output_path("constructs_dir") / "W_tk_strict.parquet"
+    frame_path = CFG.input_path("analysis_frame")
     if not w.exists():
         pytest.skip("weights missing")
+    if frame_path is None or not frame_path.exists():
+        pytest.skip(
+            "Stage 10 analysis_frame is not redistributed in the public export; "
+            "rebuild requires restricted book-level inputs"
+        )
     paths = write_refined_frame(CFG)
     assert paths["primary"].exists()
     assert paths["weighted"].exists()

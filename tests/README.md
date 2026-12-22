@@ -1,6 +1,8 @@
 # Tests
 
-Pytest/unittest modules grouped by pipeline stage. Some tests expect local CSV fixtures or restricted research inputs that are not redistributed in this export.
+Pytest/unittest modules grouped by pipeline stage. The public export can run the unit tests and the checks that use included aggregate tables. Tests that need omitted experiment files, sentence corpora, Stage 10 analysis frames, or live LLM credentials skip with an explicit reason.
+
+The presentation provenance check still validates NB13 confirmatory tables. The tracked NB14 attention-waterfall and some richness coefficients remain unvalidated and are not treated as locked findings; see `results/portfolio/nb14_waterfall_validation.md`.
 
 ## Layout
 
@@ -18,7 +20,8 @@ Pytest/unittest modules grouped by pipeline stage. Some tests expect local CSV f
 ## Run
 
 ```bash
-# Full suite (fast unit tests; skips opt-in GPU/smoke cases)
+# Public export: unit tests plus included aggregate-table checks.
+# Missing restricted inputs skip; they are not fabricated.
 .venv/bin/python -m pytest tests/ -q
 
 # Stage03 resume guards

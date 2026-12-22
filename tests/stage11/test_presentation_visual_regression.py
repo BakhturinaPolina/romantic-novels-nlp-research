@@ -53,6 +53,10 @@ def paths():
 @pytest.mark.mpl_image_compare(baseline_dir="baseline/presentation", tolerance=15)
 def test_slide04_pareto_chart_only(paths):
     apply_theme()
+    if not paths.pareto_trials.exists():
+        pytest.skip(
+            "Pareto trials.csv is an experiment artifact that is not redistributed in the public export"
+        )
     trials = prepare_pareto_points(paths)
     fig, ax = plt.subplots(figsize=(9, 6.5), layout="constrained")
     all_pts = trials[~trials["pareto_efficient"]]
