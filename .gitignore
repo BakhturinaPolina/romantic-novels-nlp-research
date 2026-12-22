@@ -48,6 +48,11 @@ lean_topic_review/experiments/
 *.htm
 docs/**/*.html
 docs/**/*.htm
+!docs/index.html
+!scripts/report/report_body.html
+
+# Private local QA artefacts
+report_build/
 
 # Local transfer bundles
 transfer_bundle/

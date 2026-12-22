@@ -4,6 +4,7 @@ Start with the repository [README](../README.md). The files below hold the longe
 
 | Document | Contents |
 |----------|----------|
+| [`index.html`](index.html) | Public research report |
 | [`../notebooks/README.md`](../notebooks/README.md) | Research-oriented index of the 28 notebooks |
 | [`research-methodology.md`](research-methodology.md) | Research design, hypotheses, dataset definitions, and evidence notes |
 | [`data-availability.md`](data-availability.md) | What is redistributed, what remains restricted, and identifier handling |
