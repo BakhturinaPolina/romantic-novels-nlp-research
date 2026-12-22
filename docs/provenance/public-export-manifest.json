@@ -26,7 +26,8 @@
     "docs/reproducibility.md",
     "docs/README.md",
     "results/README.md",
-    "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/14_exploratory_presentation_results/PUBLIC_EXPORT_NOTE.md"
+    "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/14_exploratory_presentation_results/PUBLIC_EXPORT_NOTE.md",
+    "notebooks/README.md"
   ],
   "review_decisions": {
     "identifiers": "Goodreads book_id, author_id, and series_id values were replaced with consistent pseudonyms. The reverse map is not included.",
@@ -34,6 +35,6 @@
     "license": "MIT remains the code license. docs/license-scope.md states that third-party novels and Goodreads material are not relicensed.",
     "curation": "Redundant presentation assets, development wrappers, duplicate tables, and the root README figure were removed from the public tree rather than archived."
   },
-  "n_files": 855,
+  "n_files": 856,
   "note": "Publication-safe local export, later simplified and then curated for repository navigation. Restricted evidence remains in the private research archive. This file is a construction record, not a complete rights opinion."
 }
