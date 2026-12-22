@@ -81,9 +81,10 @@ REFERENCES = """
 <ol class="source-list">
 <li>Radway, J. A. (1984). <em>Reading the Romance: Women, Patriarchy, and Popular Literature</em>. University of North Carolina Press. Reader interviews that place emotional care, recognition and restored safety at the centre of romance reading.</li>
 <li>Regis, P. (2003). <em>A Natural History of the Romance Novel</em>. University of Pennsylvania Press. Defines the romance novel through a sequence that includes a barrier, attraction, declaration and betrothal.</li>
-<li>Ogas, O., &amp; Gaddam, S. (2011). <em>A Billion Wicked Thoughts</em>. Dutton. Popular account of gendered search and narrative preferences, used here as background rather than as a measurement source.</li>
-<li>Grootendorst, M. (2022). BERTopic: Neural topic modeling with a class-based TF-IDF procedure. <em>arXiv:2203.05794</em>. <a href="https://maartengr.github.io/BERTopic/">BERTopic documentation</a>.</li>
+<li>Cawelti, J. G. (1976). <em>Adventure, Mystery, and Romance: Formula Stories as Art and Popular Culture</em>. University of Chicago Press. Treats romance as a popular formula organised around love, danger and restoration.</li>
+<li>Grootendorst, M. (2022). BERTopic: Neural topic modeling with a class-based TF-IDF procedure. <em>arXiv:2203.05794</em>. <a href="https://arxiv.org/abs/2203.05794">arXiv:2203.05794</a>.</li>
 <li>Cliff, N. (1993). Dominance statistics: Ordinal analyses to answer ordinal questions. <em>Psychological Bulletin, 114</em>(3), 494–509. Source of the Cliff’s δ contrast used for high- versus low-rated books.</li>
+<li>Benjamini, Y., &amp; Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. <em>Journal of the Royal Statistical Society: Series B, 57</em>(1), 289–300.</li>
 </ol>
 """
 
@@ -276,7 +277,7 @@ def apply() -> None:
         ),
         (
             "Contextual review followed the initial tests; independent annotation agreement is still to be assessed. <span class=\"source\">Conference presentation, slide 10.</span>",
-            "Stage 10 tests used the initial taxonomy composites. Contextual review and adjudication then recoded narrative function with ratings hidden. Stage 11 Notebook 13 is the confirmatory source for the refined tests. Independent annotation agreement is still to be assessed.",
+            "Stage 10 tests used the initial taxonomy composites. Contextual review and adjudication then recoded narrative function with ratings hidden. The subsequent confirmatory analysis is the source for the refined tests. Independent annotation agreement is still to be assessed.",
         ),
         (
             "Points from local Stage 03/04 trial tables (<code>trials_partial.csv</code>) for three embedding families × 160 BO calls (480 trials).",
@@ -287,11 +288,22 @@ def apply() -> None:
             "All families",
         ),
     ]
+    already_applied = {
+        "Contextual review followed the initial tests; independent annotation agreement is still to be assessed. <span class=\"source\">Conference presentation, slide 10.</span>": [
+            "Stage 10 tests used the initial taxonomy composites. Contextual review and adjudication then recoded narrative function with ratings hidden. Stage 11 Notebook 13 is the confirmatory source for the refined tests. Independent annotation agreement is still to be assessed.",
+            "Stage 10 tests used the initial taxonomy composites. Contextual review and adjudication then recoded narrative function with ratings hidden. The subsequent confirmatory analysis is the source for the refined tests. Independent annotation agreement is still to be assessed.",
+        ]
+    }
     for old, new in replacements:
         if old == new:
             continue
         if old not in body:
             if new in body:
+                continue
+            previous = already_applied.get(old, [])
+            matched = next((item for item in previous if item in body), None)
+            if matched:
+                body = body.replace(matched, new)
                 continue
             raise SystemExit(f"missing expected text: {old[:80]}")
         body = body.replace(old, new)
@@ -323,7 +335,7 @@ def apply() -> None:
 
     coverage_note = (
         "<p>Public reporting uses the committed construct-coverage freeze: emotional reassurance 28 topics, "
-        "tenderness 25, explicit sex 3, enacted protection 1. A later private working copy of that file is not used here. "
+        "tenderness 25, explicit sex 3, enacted protection 1. "
         "The 76-feature and 74-feature Notebook 16 specifications differ for tenderness, reassurance, non-explicit affection and explicit sex. "
         "Grooming coefficients are stable across those two snapshots; the remaining two-channel estimates should not be treated as a single canonical rerun.</p>"
     )
@@ -334,14 +346,21 @@ def apply() -> None:
             1,
         )
 
-    # Direct labels: numbered plane plus legend.
-    old_label = "text(x+dx,y+dy,r[1],'label',dx<0?'text-anchor=\"end\"':'')"
-    new_label = "text(x+dx,y+dy,String(i+1)+' · '+r[1],'label',dx<0?'text-anchor=\"end\"':'')"
-    if old_label not in body:
-        if new_label not in body:
+    # Direct labels: numbered plane points, with full names in the legend.
+    numbered_label = "text(x+dx,y+dy,String(i+1),'label','text-anchor=\"middle\"')"
+    old_labels = [
+        "text(x+dx,y+dy,r[1],'label',dx<0?'text-anchor=\"end\"':'')",
+        "text(x+dx,y+dy,String(i+1)+' · '+r[1],'label',dx<0?'text-anchor=\"end\"':'')",
+    ]
+    if numbered_label not in body:
+        replaced = False
+        for old_label in old_labels:
+            if old_label in body:
+                body = body.replace(old_label, numbered_label)
+                replaced = True
+                break
+        if not replaced:
             raise SystemExit("plane label snippet not found")
-    else:
-        body = body.replace(old_label, new_label)
     legend = (
         '<div class="plane-legend" id="plane-legend">'
         "<span><b>1</b> Relational darkness</span>"

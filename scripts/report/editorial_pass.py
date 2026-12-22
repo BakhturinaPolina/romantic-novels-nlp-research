@@ -19,6 +19,8 @@ CSS_ADD = """
 .ptrack{background:linear-gradient(to right,var(--warn-bg) var(--zero,37.5%),var(--soft) var(--zero,37.5%))}
 .ptrack:before,.ptrack:after{border-left-color:var(--muted)}
 .ptrack:after{border-left-color:var(--reach)}
+.ptrack:after{display:none}
+.promisePlot.promises .ptrack:after{display:block}
 .ptrack i,.ptrack em{background:var(--tier)}
 html[data-theme=dark] .ptrack i,html[data-theme=dark] .ptrack em{background:var(--accent)}
 .preview-grooming,.robust-block,.plane-legend{color:var(--ink)}
@@ -128,7 +130,7 @@ def robustness_html() -> str:
         + bar_block("External danger · Cliff’s δ", era["External danger"], "var(--app)")
         + bar_block("Tenderness · Cliff’s δ", era["Tenderness"], "var(--tier)")
         + "</div>"
-        "<p class=\"source\">Subgroup estimates from the exploratory notebook tables. These are descriptive "
+        "<p class=\"source\">Subgroup estimates from the exploratory subgroup tables. These are descriptive "
         "contrasts, not evidence of statistically established genre or era interactions. "
         "Protection remains a single-topic measure.</p></div>"
     )
@@ -152,6 +154,23 @@ def apply() -> None:
         ("Initial screening,slides 13–15. These estimates use the original topic groups.", "These estimates use the original topic groups, before contextual reassignment."),
         ("Initial screening, slides 13–15. These estimates use the original topic groups.", "These estimates use the original topic groups, before contextual reassignment."),
         ("averaged across 15,999 books..", "averaged across 15,999 books."),
+        ("effect-size criterion..", "effect-size criterion."),
+        (
+            "Stage 11 Notebook 13 is the confirmatory source for the refined tests.",
+            "The subsequent confirmatory analysis is the source for the refined tests.",
+        ),
+        (
+            "Subgroup estimates from the exploratory notebook tables.",
+            "Subgroup estimates from the exploratory subgroup tables.",
+        ),
+        (
+            "This report uses saved notebook outputs.",
+            "This report uses saved analysis outputs.",
+        ),
+        (
+            "These are selected screening results, not validated literary constructs. Initial screening table.",
+            "These are selected screening results, not validated literary constructs.",
+        ),
         (
             "Benjamini–Hochberg correction is applied within the primary-hypothesis family (NB13, cell 6); the verdicts follow the effect-size and measurement rule, not p-values alone. Source:.",
             "Benjamini–Hochberg correction is applied within the primary-hypothesis family. Verdicts follow the effect-size and measurement rule, not p-values alone.",
@@ -242,6 +261,10 @@ def apply() -> None:
         (
             "text(x+dx,y+dy,r[1],'label',dx<0?'text-anchor=\"end\"':'')",
             "text(x+dx,y+dy,String(i+1),'label','text-anchor=\"middle\"')",
+        ),
+        (
+            "const offsets=[[13,-16],[-13,-15],[13,-13],[13,-13],[13,22],[-13,26]];",
+            "const offsets=[[14,-16],[-16,-14],[14,16],[14,-16],[18,20],[-20,-16]];",
         ),
     ]
     for old, new in replacements:

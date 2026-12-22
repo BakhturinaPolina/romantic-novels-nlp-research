@@ -3,11 +3,10 @@
 Rebuild the public HTML report from the maintained sources in this folder.
 
 ```bash
-python scripts/report/export_report_data.py
-python scripts/report/finalize_report.py
-python scripts/report/editorial_pass.py
-python scripts/report/build_report.py
+bash scripts/report/rebuild.sh
 ```
+
+The helper needs Python with pandas. Set `PYTHON` if `python3` does not provide it.
 
 `export_report_data.py` writes public-safe aggregate tables to `docs/report_data/`.
 `finalize_report.py` restores forests, labels and measurement notes in `report_body.html`.
