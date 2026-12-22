@@ -81,7 +81,7 @@ Every axis is produced in **strict** (primary mapping only) and **generous** (pr
 `topic_lookup.parquet` was rebuilt from `placeholder_v4_call49_rerun2/taxonomy_with_radway.json`
 (182 of 348 topics on R1–R13). Book-level axes and the H1–H6 notebooks still analyse taxonomy
 leaves and theory axes; Radway phase shares are available for a follow-on chapter. Rebuild helper:
-`scripts/stage10/rebuild_topic_lookup_from_mappings.py`.
+`src/stage10_correlation_analysis/scripts/rebuild_topic_lookup_from_mappings.py`.
 
 ## Dependencies
 

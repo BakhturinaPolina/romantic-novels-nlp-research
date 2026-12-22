@@ -7,14 +7,9 @@ Stage 10 (`notebooks/07_analysis/`) remains the confirmatory taxonomy baseline.
 
 ## Run
 
+Live audits require `OPENROUTER_API_KEY` and the omitted evidence packets. The public package retains the saved audit outputs and confirmatory tables. After audits exist, master weights and the refined frame can be rebuilt with:
+
 ```bash
-# Offline / dry-run scaffold
-STAGE11_DRY_RUN=1 bash scripts/stage11/run_pipeline.sh
-
-# Live Nemo (requires OPENROUTER_API_KEY in .env)
-bash scripts/stage11/run_pipeline.sh
-
-# After audits: master + refined frame
 .venv/bin/python src/stage11_refined_construct_analysis/pipeline/07_build_master_table.py
 .venv/bin/python src/stage11_refined_construct_analysis/pipeline/08_build_refined_analysis_frame.py
 ```

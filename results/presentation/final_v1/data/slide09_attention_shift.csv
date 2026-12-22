@@ -1,6 +1,0 @@
-feature,label,mean_high,mean_low,diff_pp,diff,n_high,n_low,slide_label,short_label,display_label,display_order
-RAX_tenderness_core,tenderness,0.01703931315643579,0.016539270480489577,0.050004267594621135,0.0005000426759462114,5086,5389,Tenderness,Tenderness,Tenderness,0
-RAX_explicit_sex,explicit sex,0.0,0.0,0.0,0.0,5086,5389,Explicit sex,Explicit sex,Explicit sex,1
-RAX_appearance_grooming,appearance / grooming,0.01508067926185069,0.01687696491599377,-0.17962856541430816,-0.0017962856541430816,5086,5389,Appearance & grooming,Appearance,Appearance & grooming,2
-RAX_h3_emotional_side,emotional reassurance/security,0.034492600602190115,0.03205198118688398,0.24406194153061347,0.0024406194153061347,5086,5389,emotional security side,emotional security side,emotional security side,3
-RAX_external_danger_crisis,external danger,0.009234784018335612,0.008934506578480616,0.0300277439854996,0.000300277439854996,5086,5389,External danger,External danger,External danger,4

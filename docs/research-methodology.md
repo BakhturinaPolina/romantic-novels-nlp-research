@@ -57,7 +57,7 @@ Macro-axis notes (v2.4): Full schema in `configs/stage09/theory_aligned_index_sc
 
 ### Corpus (primary): `romance_subdataset_filtered_v3`
 
-The active modeling corpus lives under **`data/raw/romance_subdataset_filtered_v3/`**. It is the **English-only v3** cohort. Language detection on 16,460 books found **16,002** primary-English detections. The keep rule is `primary_lang == en` and `confidence >= 0.6` ([`scripts/data/detect_non_english_books.py`](../scripts/data/detect_non_english_books.py), [`v3_filtering_manifest.json`](../data/raw/romance_subdataset_filtered_v3/v3_filtering_manifest.json)). That retained **16,000** books and excluded **460**: 458 non-English books plus two English detections below the confidence threshold. The excluded Goodreads work IDs are omitted from this public export. The local `language_analysis.csv` used for this reconstruction is gitignored. Upstream EPUBs and the full v2 cohort remain under **`data/raw/romance_subdataset_downloaded_v2_full/`** (the v2 sampling note is not redistributed with the private corpus files).
+The active modeling corpus lives under **`data/raw/romance_subdataset_filtered_v3/`**. It is the **English-only v3** cohort. Language detection on 16,460 books found **16,002** primary-English detections. The keep rule is `primary_lang == en` and `confidence >= 0.6` ([`src/stage00_subdataset_sampling/scripts/detect_non_english_books.py`](../src/stage00_subdataset_sampling/scripts/detect_non_english_books.py), [`v3_filtering_manifest.json`](../data/raw/romance_subdataset_filtered_v3/v3_filtering_manifest.json)). That retained **16,000** books and excluded **460**: 458 non-English books plus two English detections below the confidence threshold. The excluded Goodreads work IDs are omitted from this public export. The local `language_analysis.csv` used for this reconstruction is gitignored. Upstream EPUBs and the full v2 cohort remain under **`data/raw/romance_subdataset_downloaded_v2_full/`** (the v2 sampling note is not redistributed with the private corpus files).
 
 - **16,000** works kept (16,460 analyzed; 16,002 English detections; 460 excluded)
 - **8,264** distinct authors (`author_id` in metadata)
@@ -274,7 +274,7 @@ A channel-specific pattern means the saved BH-adjusted *p* < .05 and the interva
 - Grooming / self-presentation: appreciation β = **−0.152** [−0.186, −0.117] vs reach β = **+0.070** [+0.049, +0.092]
 - Body grooming (EES, exploratory): appreciation β = **−0.117** vs reach β = **+0.064**
 
-The detailed figure for this contrast is [`grooming_quality_reach_coefficients.png`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.png). The compact README version is [`docs/figures/grooming_readme.png`](figures/grooming_readme.png), drawn by [`scripts/portfolio/plot_grooming_readme.py`](../scripts/portfolio/plot_grooming_readme.py) from the same tracked 76-feature Parquet table. For these two grooming constructs, the saved coefficients and intervals are identical in the 74-feature snapshot; the two models are otherwise not identical.
+The detailed figure for this contrast is [`grooming_quality_reach_coefficients.png`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.png). It is drawn from the tracked 76-feature Parquet table. For these two grooming constructs, the saved coefficients and intervals are identical in the 74-feature snapshot; the two models are otherwise not identical.
 
 **Version-sensitive examples from the 76-feature tables** (do not treat as stable until the 74-feature discrepancy is resolved by an input-pinned rerun):
 
@@ -314,7 +314,7 @@ The included Parquet tables are the archived 76-feature reporting snapshot. The 
 
 Known reproducibility limits: the later snapshot change occurred even though fitting cells were unchanged; the exact cause is not established from the available records. A future input-pinned canonical rerun has not been performed. This public export does not claim that the archived 76-feature results can be regenerated from the current notebook alone.
 
-Local CSV files must not be mixed with tracked Parquet. `load_notebook_table()` prefers Parquet when both exist, but several presentation scripts read NB16 CSV paths directly. Run `python scripts/portfolio/check_nb16_csv_parquet_snapshot.py` before using local tables. The README figure reads only `refined_two_channel_betas_wide.parquet`.
+Local CSV files must not be mixed with tracked Parquet. `load_notebook_table()` prefers Parquet when both exist. Run `python src/common/portfolio/check_nb16_csv_parquet_snapshot.py` before using local tables.
 
 Sources: [`results/portfolio/nb16_reconciliation.md`](../results/portfolio/nb16_reconciliation.md), [`nb16_reconciliation.json`](../results/portfolio/nb16_reconciliation.json), [`nb16_pattern_comparison.csv`](../results/portfolio/nb16_pattern_comparison.csv).
 
@@ -471,7 +471,6 @@ Terragni, S., et al. (2021). OCTIS: Comparing and optimizing topic models is sim
 | Final analysis walkthrough (nine notebooks) | [`notebooks/07_analysis/README.md`](../notebooks/07_analysis/README.md) |
 | Stage 10 code and design | [`src/stage10_correlation_analysis/README.md`](../src/stage10_correlation_analysis/README.md) |
 | Stage 11 refined construct analysis | [`notebooks/08_refined_construct_analysis/README.md`](../notebooks/08_refined_construct_analysis/README.md), [`final_verdict_table.md`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/final_verdict_table.md), [`post_freeze_claim_hierarchy.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/post_freeze_claim_hierarchy.parquet), [`synthesis_quality_reach.md`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/synthesis_quality_reach.md) |
-| Presentation review notebook | [`notebooks/09_presentation/00_presentation_review.ipynb`](../notebooks/09_presentation/00_presentation_review.ipynb), [`notebooks/09_presentation/README.md`](../notebooks/09_presentation/README.md) |
 | Stage 09 mapping quality | [`results/reports/stage09/`](../results/reports/stage09/) |
 | Stage methodology memos | [`results/reports/`](../results/reports/README.md) |
 | Hypothesis testing results | [`notebooks/07_analysis/05_hypothesis_tests.ipynb`](../notebooks/07_analysis/05_hypothesis_tests.ipynb), [`final_verdict_table.md`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/final_verdict_table.md) |

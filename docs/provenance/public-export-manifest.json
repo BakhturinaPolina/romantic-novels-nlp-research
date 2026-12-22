@@ -1,7 +1,7 @@
 {
   "source_commit": "c4f4e0c43ce13f46a5ea68012741ae119032439a",
   "source_branch": "cursor/romance-portfolio-integration-8543",
-  "construction": "git archive of the source commit, plus the reviewed working-tree files listed below. Original Git history was not copied.",
+  "construction": "git archive of the source commit, plus the reviewed working-tree files listed below. Original Git history was not copied. The public tree was later curated to a smaller research package.",
   "reviewed_overlays": [
     "README.md",
     "docs/README.md",
@@ -9,17 +9,14 @@
     "docs/reproducibility.md",
     "docs/data-availability.md",
     "docs/license-scope.md",
-    "docs/figures/grooming_readme.png",
     "src/stage01_ingestion/README.md",
     "src/stage02_preprocessing/README.md",
     "results/README.md",
     "results/reports/README.md",
-    "scripts/portfolio/plot_grooming_quality_reach.py",
-    "scripts/portfolio/plot_grooming_readme.py",
-    "scripts/portfolio/check_nb16_csv_parquet_snapshot.py",
+    "src/common/portfolio/plot_grooming_quality_reach.py",
+    "src/common/portfolio/check_nb16_csv_parquet_snapshot.py",
     "results/portfolio/nb14_waterfall_validation.md",
     "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.png",
-    "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.svg",
     "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.json"
   ],
   "export_only_additions": [
@@ -28,16 +25,15 @@
     "docs/provenance/public-export-manifest.json",
     "docs/reproducibility.md",
     "docs/README.md",
-    "docs/figures/grooming_readme.png",
     "results/README.md",
-    "scripts/portfolio/plot_grooming_readme.py",
     "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/14_exploratory_presentation_results/PUBLIC_EXPORT_NOTE.md"
   ],
   "review_decisions": {
     "identifiers": "Goodreads book_id, author_id, and series_id values were replaced with consistent pseudonyms. The reverse map is not included.",
     "radway_rationales": "Interpretive Radway rationales were retained after quoted novel snippets were removed.",
-    "license": "MIT remains the code license. docs/license-scope.md states that third-party novels and Goodreads material are not relicensed."
+    "license": "MIT remains the code license. docs/license-scope.md states that third-party novels and Goodreads material are not relicensed.",
+    "curation": "Redundant presentation assets, development wrappers, duplicate tables, and the root README figure were removed from the public tree rather than archived."
   },
-  "n_files": 1234,
-  "note": "Publication-safe local export, later simplified for repository navigation. Restricted evidence remains in the private research archive. This file is a construction record, not a complete rights opinion."
+  "n_files": 855,
+  "note": "Publication-safe local export, later simplified and then curated for repository navigation. Restricted evidence remains in the private research archive. This file is a construction record, not a complete rights opinion."
 }

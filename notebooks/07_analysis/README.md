@@ -42,15 +42,7 @@ Invariants are checked by `pytest tests/stage10/`.
 
 ## Editing the notebooks
 
-Sources are percent-format Python in [`_src/`](_src/), which is what to edit and review. Convert and run:
-
-```bash
-.venv/bin/python scripts/stage10/percent_to_notebook.py notebooks/07_analysis/_src/05_hypothesis_tests.py
-.venv/bin/jupyter nbconvert --to notebook --execute --inplace \
-  --ExecutePreprocessor.timeout=7200 notebooks/07_analysis/05_hypothesis_tests.ipynb
-```
-
-Pass `notebooks/07_analysis/_src/*.py` to convert all nine at once. Notebook 08 takes about 5 minutes to execute; the rest are faster.
+The public package keeps the executed notebooks with saved outputs. Re-running them requires the omitted literary corpus and local analysis frames.
 
 ## Measurement choices worth knowing before reading
 

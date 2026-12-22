@@ -15,14 +15,14 @@ Saved tables, figures, and notebooks can be inspected from this repository alone
 git clone https://github.com/BakhturinaPolina/romantic-novels-nlp-research.git
 cd romantic-novels-nlp-research
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements-venv.txt
+pip install -r requirements.txt
 pip install --no-deps octis==1.14.0
 python -m spacy download en_core_web_sm
 cp .env.example .env   # API keys only if LLM labelling stages are rerun
 python -m src.common.check_gpu_setup
 ```
 
-`requirements-venv.txt` delegates to `requirements.txt`. Stage entry points are listed in the [`Makefile`](../Makefile) and [`docker/README.md`](../docker/README.md).
+Stage entry points are the Python modules under `src/`. Shared path settings are in `configs/paths.yaml`.
 
 ## Tests
 

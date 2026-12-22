@@ -2,7 +2,7 @@
 
 Pytest/unittest modules grouped by pipeline stage. The public export can run the unit tests and the checks that use included aggregate tables. Tests that need omitted experiment files, sentence corpora, Stage 10 analysis frames, or live LLM credentials skip with an explicit reason.
 
-The presentation provenance check still validates NB13 confirmatory tables. The tracked NB14 attention-waterfall and some richness coefficients remain unvalidated and are not treated as locked findings; see `results/portfolio/nb14_waterfall_validation.md`.
+The tracked NB14 attention-waterfall and some richness coefficients remain unvalidated and are not treated as locked findings; see `results/portfolio/nb14_waterfall_validation.md`.
 
 ## Layout
 

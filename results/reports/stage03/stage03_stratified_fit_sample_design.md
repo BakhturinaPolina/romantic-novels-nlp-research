@@ -11,7 +11,7 @@ This note documents how Stage 03 chooses the documents on which BERTopic is *fit
 
 ## 1. Problem: what should the fit corpus be?
 
-The operational corpus is the v2 cohort of **17,514 romance works** (see [`subdataset_sampling_v1_design_and_v2_downloaded_corpus.md`](../stage00/subdataset_sampling_v1_design_and_v2_downloaded_corpus.md)), parsed to sentence splits of roughly **82M train** and **17.7M val** rows (`data/processed/romance_subdataset_downloaded_v2_sentences/`). BERTopic cannot fit UMAP + HDBSCAN on ~100M points on a single GPU, so the model is **fit on a bounded subsample and then `.transform()`-ed onto the rest**. The subsample size cap is therefore a *clustering* constraint (GPU memory), not an *embedding* constraint.
+The operational corpus for this design note is the earlier v2 cohort of **17,514 romance works**. The public modelling corpus is the later English-only v3 set of 16,000 books; see [`docs/research-methodology.md`](../../../docs/research-methodology.md). BERTopic cannot fit UMAP + HDBSCAN on ~100M points on a single GPU, so the model is **fit on a bounded subsample and then `.transform()`-ed onto the rest**. The subsample size cap is therefore a *clustering* constraint (GPU memory), not an *embedding* constraint.
 
 The question this report answers is **which** ~500,000 sentence rows become the fit corpus.
 
@@ -142,7 +142,7 @@ Re-running with the same seed and the same input CSVs reproduces the index files
 
 ## 7. Relationship to the Stage 01 corpus design
 
-The Stage 01 subsampling ([`subdataset_sampling_v1_design_and_v2_downloaded_corpus.md`](../stage00/subdataset_sampling_v1_design_and_v2_downloaded_corpus.md)) is a **book-level, time-stratified** design (year bin x genre group x engagement tier x rating tier; 70/15/15 time split). This Stage 03 fit sample is a **sentence-level** design *within* the train split, addressing a different failure mode (per-sentence dominance) at a different stage (model fitting). They are complementary: Stage 01 fixes which books are studied; Stage 03 fixes which sentences train the topic model.
+The Stage 01 subsampling is a **book-level, time-stratified** design (year bin x genre group x engagement tier x rating tier; 70/15/15 time split). This Stage 03 fit sample is a **sentence-level** design *within* the train split, addressing a different failure mode (per-sentence dominance) at a different stage (model fitting). They are complementary: Stage 01 fixes which books are studied; Stage 03 fixes which sentences train the topic model.
 
 ---
 

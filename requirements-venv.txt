@@ -1,4 +1,0 @@
-# Unified environment for Stage03/04/05/05b pipeline.
-# Install with: .venv/bin/pip install -r requirements-venv.txt
-# This file intentionally delegates to requirements.txt to avoid drift.
--r requirements.txt

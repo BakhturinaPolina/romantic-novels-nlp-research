@@ -27,24 +27,12 @@ Prompts are hypothesis-specific (not one giant multi-criterion prompt). Shared e
 | `15_emotion_embodiment_social_world_exploration` | **Post-hoc exploratory** — emotion functions, felt vs looked-at body, family/social embeddedness (survivors seed questions only; does not alter H1–H6) |
 | `16_refined_goodreads_quality_reach` | **Secondary discriminant** — refined constructs against reader appreciation vs reach/popularity (does not alter H1–H6; Stage 10 NB06 remains taxonomy baseline) |
 
-Edit `_src/*.py`, then:
+The public package keeps the executed notebooks with saved outputs. Live audits and full-pipeline reruns require the omitted evidence packets and API credentials. After audits exist, master weights and the refined frame can be rebuilt with:
 
 ```bash
-.venv/bin/python scripts/stage11/percent_to_notebook.py notebooks/08_refined_construct_analysis/_src/*.py
-```
-
-## Pipeline (API outside notebooks)
-
-```bash
-# Full chain (needs OPENROUTER_API_KEY for live audits)
-bash scripts/stage11/run_pipeline.sh
-
-# After audits exist: master weights + refined frame
 .venv/bin/python src/stage11_refined_construct_analysis/pipeline/07_build_master_table.py
 .venv/bin/python src/stage11_refined_construct_analysis/pipeline/08_build_refined_analysis_frame.py
 ```
-
-Dry-run: `STAGE11_DRY_RUN=1 bash scripts/stage11/run_pipeline.sh`
 
 ## Integrity traps (auto-checked)
 
@@ -64,51 +52,19 @@ Outputs: `results/stage11_refined_construct_analysis/v4_l12_granular_final_call4
 
 ## Human-review pack (all topics)
 
-Shared PDF + markdown with **every** audited topic across H1–H6 (labels, old taxonomy leaf, new codes, novel sentences, Pass A/B/C rationales):
-
-```bash
-.venv/bin/python scripts/stage11/export_human_review_pdf.py
-```
-
-Writes under `results/stage11_refined_construct_analysis/<run_id>/human_review/`:
-
-- `stage11_human_review_all_topics.pdf`
-- `stage11_human_review_all_topics.md`
-- `stage11_human_review_h{1..6}.md`
+The original human-review packs contain novel sentences and are not redistributed. Confirmatory claims use the saved aggregate tables under `results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/`.
 
 ### Landscape survivors (Stage10 NB01 gate)
 
-38 topics with `|Cliff's delta| ≥ 0.11` and bootstrap CI excluding zero:
+38 topics with `|Cliff's delta| ≥ 0.11` and bootstrap CI excluding zero. The public package retains the saved freeze decisions and confirmatory tables. The original human-review PDF exporters are part of the private research archive.
 
-```bash
-.venv/bin/python scripts/stage11/export_landscape_survivors_review_pdf.py
-```
+### H3 + H4 manual freeze
 
-Writes `stage10_landscape_survivors_review.pdf` / `.md` and `landscape_survivors_decisions.json`.
+The H3 and H4 freezes are already applied in the saved construct dictionary and confirmatory tables.
 
-### H3 + H4 manual freeze (apply both)
-
-```bash
-.venv/bin/python scripts/stage11/export_h3_manual_freeze_pdf.py
-.venv/bin/python scripts/stage11/export_h4_manual_freeze_pdf.py
-# After filling decisions → h3_manual_freeze.json + h4_manual_freeze.json with frozen=true:
-bash scripts/stage11/apply_h3_h4_manual_freeze.sh
-```
-
-See `human_review/post_freeze_claim_hierarchy.md` for confirmatory vs exploratory claims.
+See [`post_freeze_claim_hierarchy.parquet`](../../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/post_freeze_claim_hierarchy.parquet) for confirmatory versus exploratory claims.
 
 **Claim boundary:** Notebook **13** decides what you can claim. Notebook **12** is the security/care deep-dive source; Notebook **14** reuses it for presentation and adds residual Goodreads / dose-response / attention figures. Notebook **15** is a separate post-hoc exploration of emotion/embodiment/social world (full-corpus candidate retrieval; rating-blind coding; provisional freeze until `frozen: true`). Notebook **16** re-checks appreciation vs reach on refined Stage 11 constructs (secondary discriminant; reach never upgrades H1–H6). None of 12, 14, 15, or 16 changes H1–H6 confirmatory verdicts.
-
-### Presentation figures (audited rebuild)
-
-Rebuild presentation/appendix figures from saved Stage 11 tables (does not re-estimate models):
-
-```bash
-.venv/bin/python scripts/stage11/build_presentation_figures.py
-```
-
-Writes `results/stage11_refined_construct_analysis/<run_id>/presentation_figures/`.  
-Guide + audit: `notebooks/08_refined_construct_analysis/presentation_figures/`.
 
 ### Notebook 15 — emotion / embodiment / social world
 
@@ -127,17 +83,7 @@ Artifacts: `results/.../ees_exploration/` and `notebook_analysis/15_emotion_embo
 
 ### H4 manual freeze (26 atom topics)
 
-Lean checklist PDF for external protection + protective commitment + possession/control (no LLM rationales):
-
-```bash
-.venv/bin/python scripts/stage11/export_h4_manual_freeze_pdf.py
-# After filling decisions → h4_manual_freeze.json with frozen=true:
-bash scripts/stage11/apply_h4_manual_freeze.sh
-
-# H3 emotional vs material dichotomy checklist (lean PDF):
-.venv/bin/python scripts/stage11/export_h3_manual_freeze_pdf.py
-# Outputs: stage11_h3_manual_freeze.pdf/.md + h3_manual_freeze_decisions.json
-```
+The H4 freeze is already applied in the saved construct dictionary and confirmatory tables.
 
 Execute notebooks (outputs saved for GitHub):
 

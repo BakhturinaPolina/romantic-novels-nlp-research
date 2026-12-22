@@ -1,16 +1,18 @@
 # Results
 
-Saved analytical outputs for inspection. Paths below are the main entry points; notebooks and scripts still read the nested run directories.
+Saved analytical outputs for inspection. The nested run directories remain because notebooks and source modules still read those paths. This index points to the principal sources.
 
 | Category | Location |
-|----------|----------|
-| Model-selection trials | [`portfolio/model_selection_trials.csv`](portfolio/model_selection_trials.csv) |
-| Confirmatory H1–H6 verdicts | [`stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/) |
-| Two-channel rating and rating-count models | [`stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/) |
-| Stage 10 taxonomy analysis | [`stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/`](stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/) |
-| 76-feature vs 74-feature NB16 comparison | [`portfolio/nb16_reconciliation.md`](portfolio/nb16_reconciliation.md) |
+|---|---|
+| Corpus statistics | [`stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/00_data_foundations/tables/foundations_summary.parquet`](stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/00_data_foundations/tables/foundations_summary.parquet), [`integrity_checks.parquet`](stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/00_data_foundations/tables/integrity_checks.parquet), [`data/raw/romance_subdataset_filtered_v3/v3_filtering_manifest.json`](../data/raw/romance_subdataset_filtered_v3/v3_filtering_manifest.json) |
+| Topic-model evaluation | [`portfolio/model_selection_trials.csv`](portfolio/model_selection_trials.csv), [`reports/stage04/`](reports/stage04/), [`selection/`](selection/) |
+| Topic interpretation and taxonomy | [`stage09_category_mapping/`](stage09_category_mapping/), [`reports/stage08/stage08_label_qc_call49.md`](reports/stage08/stage08_label_qc_call49.md), [`reports/stage09/`](reports/stage09/) |
+| Literary construct validation | [`stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/07_refined_construct_dictionary/`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/07_refined_construct_dictionary/), [`stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/08_refined_axes_validity/`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/08_refined_axes_validity/) |
+| Confirmatory hypothesis testing | [`stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/) |
+| Regression analysis | [`stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/) |
+| Predictive and robustness checks | [`stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/05_hypothesis_tests/`](stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/05_hypothesis_tests/), [`stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/08_robustness/`](stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/08_robustness/), [`stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/11_refined_robustness/`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/11_refined_robustness/) |
+| Exploratory analysis | [`stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/14_exploratory_presentation_results/`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/14_exploratory_presentation_results/), [`stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/15_emotion_embodiment_social_world_exploration/`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/15_emotion_embodiment_social_world_exploration/) |
+| 76-feature versus 74-feature NB16 comparison | [`portfolio/nb16_reconciliation.md`](portfolio/nb16_reconciliation.md) |
 | Unvalidated NB14 waterfall note | [`portfolio/nb14_waterfall_validation.md`](portfolio/nb14_waterfall_validation.md) |
-| Stage memos | [`reports/`](reports/) |
-| Presentation figures | [`presentation/final_v1/figures/`](presentation/final_v1/figures/) |
 
-The detailed grooming coefficient figure remains with the NB16 outputs: [`grooming_quality_reach_coefficients.png`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.png). The compact README figure is [`docs/figures/grooming_readme.png`](../docs/figures/grooming_readme.png).
+The detailed grooming coefficient figure remains with the NB16 outputs: [`grooming_quality_reach_coefficients.png`](stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.png).

@@ -1,15 +1,14 @@
 # Analysis reports
 
-Markdown design memos, methodology notes, and decision logs. See [`docs/research-methodology.md`](../../docs/research-methodology.md) for the current methods overview.
+Markdown design memos and decision logs retained for the public research package. See [`docs/research-methodology.md`](../../docs/research-methodology.md) for the current methods overview.
 
 | Folder | Contents |
-|--------|----------|
-| [`stage00/`](stage00/) | Corpus subsampling design (v1/v2 cohort) |
-| [`stage03/`](stage03/) | Stratified fit sample, BO search space, post-hoc cleaning |
-| [`stage04/`](stage04/) | BO selection reports |
-| [`stage05/`](stage05/) | Final-fit preprocessing, debugging, soft probabilities; [call 73 full-corpus report](stage05/stage05_v4_call73_full_corpus_report.md) |
-| [`stage08/`](stage08/) | LLM labeling pilots, prompt sweep, model decisions |
-| [`stage09/`](stage09/) | Taxonomy axis/context design (v2.3) |
+|---|---|
+| [`call49/`](call49/) | Final-model analysis strategy and axis audits |
+| [`stage03/`](stage03/) | Stratified fit sample, search-space prior, and post-hoc cleaning limits |
+| [`stage04/`](stage04/) | Granular selection reports and four-model comparison |
+| [`stage05/`](stage05/) | Final-fit preprocessing and probability notes |
+| [`stage08/`](stage08/) | Call 49 labelling quality control |
+| [`stage09/`](stage09/) | Taxonomy design and call 49 mapping review |
 | [`stage11/`](stage11/) | Power analysis |
-| [`call73/`](call73/) | Frozen placeholder v4 call 73 cross-stage strategy |
-| [`project/`](project/) | Stoplist cleaning and related project notes |
+| [`project/`](project/) | Stoplist cleaning notes |

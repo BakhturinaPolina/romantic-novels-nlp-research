@@ -19,11 +19,7 @@ Stage 08B — Descriptive topic labeling
 
 ## Usage
 
-```bash
-bash scripts/stage07/run_stage07_placeholder_v4_models.sh
-bash scripts/stage08/run_stage08a_quality_adjudication.sh
-# then Stage 08B labeling with configs/stage08/stage08_labeling.yaml
-```
+Stage 07 and 08a entry points live in the corresponding `src/` packages. The public package retains the saved quality decisions used by the final call 49 analysis.
 
 ## Config
 

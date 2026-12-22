@@ -21,23 +21,13 @@ See [`configs/stage08/stage08_labeling.yaml`](../../configs/stage08/stage08_labe
 ## Run labeling
 
 ```bash
-scripts/stage08/run_stage08_placeholder_v4_call.sh
-```
-
-Or directly:
-
-```bash
 python -m src.stage08_llm_labeling.openrouter_experiments.core.main_openrouter \
   --stage08-config configs/stage08/stage08_labeling.yaml
 ```
 
 ## Gold regression (30 topics)
 
-Before a full-corpus relabel, run the golden panel:
-
-```bash
-scripts/stage08/run_stage08_gold_regression.sh
-```
+The gold panels remain in `golden/`. A live regression run requires API credentials and the omitted snippet-bearing inputs.
 
 Gold expectations:
 - Labeling: [`golden/call73_gold_30.yaml`](golden/call73_gold_30.yaml)

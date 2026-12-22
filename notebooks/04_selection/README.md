@@ -28,7 +28,7 @@ Per run in `selection_notebooks_v4_granular.yaml`:
 | `eval_select_top_k` | `results/selection/v4_{model}_granular_phase1_dryrun/top_k.csv` (CLI validation) |
 | `phase2_compare_dir` | `results/experiments/v4_{model}_granular_phase2_pareto/final_compare` (Phase 2 merge) |
 
-Requires Phase 1 BO + [`run_v4_granular_phase1_dryrun.sh`](../../scripts/stage04/run_v4_granular_phase1_dryrun.sh) per embedding; the Phase 2 section degrades gracefully if `final_compare/` is missing.
+The original per-run experiment directories are not redistributed. The public scientific record is the consolidated table [`results/portfolio/model_selection_trials.csv`](../../results/portfolio/model_selection_trials.csv). Saved notebook outputs remain inspectable. Re-running the notebooks requires the omitted trial CSVs.
 
 ## Selection strategies compared (per run)
 

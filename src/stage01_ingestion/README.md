@@ -107,4 +107,4 @@ stage01_ingestion/
 ## See also
 
 - [Stage 02: preprocessing / BookNLP stoplist](../stage02_preprocessing/README.md)
-- [Corpus sampling note](../../results/reports/stage00/subdataset_sampling_v1_design_and_v2_downloaded_corpus.md) — v1/v2 cohort design; the older `01_stage_reports` methodology path is not in this checkout
+- [Research methodology](../../docs/research-methodology.md) — corpus construction, language filtering, and analysis-frame counts

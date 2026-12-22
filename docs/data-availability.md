@@ -12,7 +12,7 @@ Included materials are aggregate or derived:
 
 - NB13 confirmatory tables under `results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/`
 - NB16 two-channel tables under `.../16_refined_goodreads_quality_reach/`
-- The grooming quality-versus-reach figure, its JSON source values, and `scripts/portfolio/plot_grooming_quality_reach.py`
+- The grooming quality-versus-reach figure, its JSON source values, and `src/common/portfolio/plot_grooming_quality_reach.py`
 - Model-selection trial extracts and selected Stage 10/11 figures
 - Book-level analysis frames that store construct shares and metadata, not novel sentences
 - Sanitized taxonomy mapping files with classifier codes, labels, keywords, and scene summaries; LLM rationales and representative snippets were removed
@@ -51,11 +51,8 @@ Reviewed working-tree files included in this export:
 - `src/stage02_preprocessing/README.md`
 - `results/README.md`
 - `results/reports/README.md`
-- `scripts/portfolio/plot_grooming_quality_reach.py`
-- `scripts/portfolio/plot_grooming_readme.py`
-- `scripts/portfolio/check_nb16_csv_parquet_snapshot.py`
+- `src/common/portfolio/plot_grooming_quality_reach.py`
+- `src/common/portfolio/check_nb16_csv_parquet_snapshot.py`
 - `results/portfolio/nb14_waterfall_validation.md`
-- `docs/figures/grooming_readme.png`
 - `results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.png`
-- `results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.svg`
 - `results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.json`

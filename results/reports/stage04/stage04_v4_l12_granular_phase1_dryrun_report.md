@@ -17,7 +17,7 @@
 | Frozen analysis | 73 | 0.657 | 0.669 | 329 | 0.509 (rank 8) | Phase 2 **stable**; taxonomy/downstream frozen |
 | Phase 2 band pick | 49 | 0.654 | 0.686 | 373 | 0.512 (rank 7) | Stable refit; in Phase 2 shortlist |
 
-**Headline:** Granular Stage04 selection favors high-diversity configs in the 300–400 topic band. The automated winner (**call 142**) was **not** in the Phase 2 stability shortlist (band-based selection, different criteria). **Call 73 remains frozen** for taxonomy and placeholder downstream work per [call 73 strategy memo](../call73/placeholder_v4_call73_analysis_strategy.md).
+**Headline:** Granular Stage04 selection favors high-diversity configs in the 300–400 topic band. The automated winner (**call 142**) was **not** in the Phase 2 stability shortlist (band-based selection, different criteria). **Call 73 remained frozen** for taxonomy and placeholder downstream work at the time of this Phase 1 report. The later analysis model is call 49; see [call 49 strategy](../call49/placeholder_v4_call49_analysis_strategy.md).
 
 ---
 
