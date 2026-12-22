@@ -1,0 +1,44 @@
+{
+  "figure": "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.png",
+  "source_table": "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/refined_two_channel_betas_wide.parquet",
+  "n_features_in_source_table": 76,
+  "analytical_snapshot": {
+    "public_reporting_version": "76-feature",
+    "parquet_commit": "bb5e9cb",
+    "restored_at": "c3bdfa5",
+    "source_format": "parquet",
+    "csv_fallback": false
+  },
+  "estimand": "Standardized partial beta from NB16 two-channel models. Quality: reliability-weighted regression of Bayesian-shrunk average rating. Reach: unweighted OLS of log1p(ratings_count). Controls: log_pages, n_sentences, publication_year, genre_group. Author-clustered standard errors. Intervals are the saved 95% CIs. Associations, not causal effects. Standardized coefficients are not changes in original rating or rating-count units.",
+  "note": "For grooming and body grooming only, saved coefficients, standard errors, and 95% intervals are identical in the archived 76-feature and 74-feature NB16 snapshots. This does not imply that the two models are identical.",
+  "rows": [
+    {
+      "feature": "RAX_appearance_grooming",
+      "display_label": "Grooming / self-presentation",
+      "quality_beta": -0.15168731643207845,
+      "quality_ci_low": -0.1859053706557603,
+      "quality_ci_high": -0.1174692622083966,
+      "reach_beta": 0.07030850612916556,
+      "reach_ci_low": 0.049043890472670604,
+      "reach_ci_high": 0.09157312178566052,
+      "quality_n_obs": 15999,
+      "reach_n_obs": 15999,
+      "measurement_gate": "viable",
+      "channel_pattern": "opposite_signs"
+    },
+    {
+      "feature": "EES_body_grooming",
+      "display_label": "Body grooming",
+      "quality_beta": -0.11718018931750511,
+      "quality_ci_low": -0.14831048983225445,
+      "quality_ci_high": -0.08604988880275577,
+      "reach_beta": 0.06380057413604322,
+      "reach_ci_low": 0.04364034772652586,
+      "reach_ci_high": 0.08396080054556057,
+      "quality_n_obs": 15999,
+      "reach_n_obs": 15999,
+      "measurement_gate": "viable",
+      "channel_pattern": "opposite_signs"
+    }
+  ]
+}

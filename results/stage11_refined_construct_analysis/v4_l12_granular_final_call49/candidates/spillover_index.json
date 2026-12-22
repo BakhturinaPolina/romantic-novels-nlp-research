@@ -1,0 +1,83 @@
+{
+  "H1": {
+    "n_candidates": 28,
+    "n_promoted": 6,
+    "promoted_topic_ids": [
+      24,
+      61,
+      82,
+      244,
+      267,
+      303
+    ],
+    "dry_run": false,
+    "path": "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/candidates/h1_spillover.json"
+  },
+  "H3": {
+    "n_candidates": 40,
+    "n_promoted": 12,
+    "promoted_topic_ids": [
+      10,
+      22,
+      27,
+      112,
+      137,
+      140,
+      141,
+      143,
+      191,
+      193,
+      316,
+      345
+    ],
+    "dry_run": false,
+    "path": "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/candidates/h3_spillover.json"
+  },
+  "H4": {
+    "n_candidates": 80,
+    "n_promoted": 39,
+    "promoted_topic_ids": [
+      20,
+      24,
+      27,
+      33,
+      51,
+      59,
+      68,
+      69,
+      73,
+      78,
+      82,
+      87,
+      91,
+      100,
+      102,
+      107,
+      113,
+      114,
+      117,
+      121,
+      122,
+      128,
+      148,
+      157,
+      181,
+      184,
+      223,
+      236,
+      238,
+      239,
+      249,
+      258,
+      282,
+      294,
+      324,
+      329,
+      335,
+      338,
+      363
+    ],
+    "dry_run": false,
+    "path": "results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/candidates/h4_spillover.json"
+  }
+}

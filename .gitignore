@@ -1,0 +1,51 @@
+# Python
+*.py[cod]
+*$py.class
+*.so
+.venv/
+.pytest_cache/
+__pycache__/
+*.egg-info/
+
+# Local env and secrets
+.env
+*.env
+.envrc
+.python-version
+
+# Caches, logs, temp
+cache/**
+!cache/.gitkeep
+logs/**
+!logs/.gitkeep
+*.log
+*.tmp
+*.temp
+*.bak
+.DS_Store
+*.ipynb_checkpoints
+
+# Restricted research inputs and private evidence
+*.epub
+data/raw/**
+!data/raw/**/
+!data/raw/.gitkeep
+!data/raw/romance_subdataset_filtered_v3/v3_filtering_manifest.json
+sentences_*.csv
+results/stage11_refined_construct_analysis/**/evidence_packets/
+results/stage11_refined_construct_analysis/**/audits/
+results/stage11_refined_construct_analysis/**/human_review/
+results/stage11_refined_construct_analysis/**/notebook_analysis/**/close_reading_pack.md
+results/stage10_correlation_analysis/**/close_reading_pack*
+results/stage08_llm_labeling/**/labels_pos_*.json
+results/stage08_llm_labeling/**/topic_metadata*.json
+lean_topic_review/outputs/
+lean_topic_review/experiments/
+
+# HTML reports and HTML-specific assets
+*.html
+*.htm
+docs/
+
+# Local transfer bundles
+transfer_bundle/

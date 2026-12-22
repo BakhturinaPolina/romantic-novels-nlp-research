@@ -1,0 +1,6 @@
+construct,domain,cliffs_delta,ci_low,ci_high,status,n_topics,author_split_stable,feature,slide_label,short_label,display_label
+emotion_containment,emotion,0.18224971755065056,0.15336884142514345,0.21152827967412507,measurable,3.0,True,emotion_containment,Emotional containment,Emotional containment,Emotional containment
+emotion_coregulation,emotion,0.06798588493900448,0.03594941293162414,0.09789620908676851,measurable,10.0,True,emotion_coregulation,Emotional co-regulation,Co-regulation,Emotional co-regulation
+body_grooming,embodiment,-0.1304272032271503,-0.15107500864514284,-0.10896355828752692,measurable,4.0,True,body_grooming,Body grooming,Body grooming,Body grooming
+felt_body,embodiment,0.06413743730310362,0.0419739617564712,0.08948243943273852,measurable,48.0,True,felt_body,Felt body,Felt body,Felt body
+supportive_social_embeddedness,social,0.07800728198679141,0.056428188178727655,0.09938405865577095,measurable,17.0,True,supportive_social_embeddedness,Supportive social world,Supportive social world,Supportive social world

@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "label",
+    "scene_summary",
+    "is_noise",
+    "rationale",
+    "content_type",
+    "exclude_from_axes",
+    "sexual_explicitness",
+    "sexual_function",
+    "consent_status"
+  ],
+  "properties": {
+    "content_type": {
+      "type": "string",
+      "enum": [
+        "scene",
+        "discourse",
+        "subgenre_marker",
+        "noise"
+      ]
+    },
+    "exclude_from_axes": { "type": "boolean" },
+    "sexual_explicitness": {
+      "type": "string",
+      "enum": ["none", "affection_only", "suggestive", "explicit"]
+    },
+    "sexual_function": {
+      "type": "string",
+      "enum": [
+        "none",
+        "nonsexual_affection",
+        "sexual_tension",
+        "presex_escalation",
+        "contraception_preparation",
+        "sexual_negotiation",
+        "explicit_contact",
+        "orgasm_climax",
+        "postsex_aftercare",
+        "postsex_arousal",
+        "sex_without_commitment",
+        "consent_boundary"
+      ]
+    },
+    "consent_status": {
+      "type": "string",
+      "enum": [
+        "not_applicable",
+        "consensual_implied",
+        "unclear_from_topic",
+        "coercion_watchlist",
+        "nonconsent_explicit"
+      ]
+    },
+    "label": { "type": "string", "minLength": 1 },
+    "scene_summary": { "type": "string" },
+    "is_noise": { "type": "boolean" },
+    "rationale": { "type": "string" }
+  },
+  "additionalProperties": true
+}

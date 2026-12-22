@@ -1,0 +1,225 @@
+{
+  "hypothesis": "H3",
+  "n_candidates": 6,
+  "n_promoted": 6,
+  "promoted_topic_ids": [
+    22,
+    112,
+    190,
+    191,
+    193,
+    345
+  ],
+  "rows": [
+    {
+      "hypothesis": "H3",
+      "topic_id": 22,
+      "include": true,
+      "confidence": null,
+      "suggested_code_family": "money_provision",
+      "rationale": "dry-run spillover H3",
+      "candidate": {
+        "topic_id": 22,
+        "taxonomy_main_id": "6.1b",
+        "taxonomy_secondary_id": null,
+        "sexual_explicitness": "none",
+        "sexual_function": "none",
+        "heuristic_notes": "mechanic:economic_power; proto:money,pay for,bills; weak_proto:pay",
+        "n_signals": 3,
+        "source": "h3_full_corpus_material_discovery"
+      },
+      "model": "mistralai/Mistral-Nemo-Instruct-2407",
+      "dry_run": true,
+      "response": {
+        "topic_id": 22,
+        "relationship_directed_transfer": "unclear",
+        "provision_function": "money_provision",
+        "main_couple_target": "unclear",
+        "exclude_reason": "none",
+        "promote_to_full_H3_audit": true,
+        "include": true,
+        "supporting_cues": [
+          "mechanic:economic_power; proto:money,pay for,bills; weak_proto:pay"
+        ],
+        "rationale": "dry-run spillover H3",
+        "dry_run": true
+      }
+    },
+    {
+      "hypothesis": "H3",
+      "topic_id": 112,
+      "include": true,
+      "confidence": null,
+      "suggested_code_family": "money_provision",
+      "rationale": "dry-run spillover H3",
+      "candidate": {
+        "topic_id": 112,
+        "taxonomy_main_id": "6.4",
+        "taxonomy_secondary_id": "6.2",
+        "sexual_explicitness": "none",
+        "sexual_function": "none",
+        "heuristic_notes": "primary_leaf=6.4; secondary_leaf=6.2; proto:employment; weak_proto:job",
+        "n_signals": 3,
+        "source": "h3_full_corpus_material_discovery"
+      },
+      "model": "mistralai/Mistral-Nemo-Instruct-2407",
+      "dry_run": true,
+      "response": {
+        "topic_id": 112,
+        "relationship_directed_transfer": "unclear",
+        "provision_function": "money_provision",
+        "main_couple_target": "unclear",
+        "exclude_reason": "none",
+        "promote_to_full_H3_audit": true,
+        "include": true,
+        "supporting_cues": [
+          "primary_leaf=6.4; secondary_leaf=6.2; proto:employment; weak_proto:job"
+        ],
+        "rationale": "dry-run spillover H3",
+        "dry_run": true
+      }
+    },
+    {
+      "hypothesis": "H3",
+      "topic_id": 190,
+      "include": true,
+      "confidence": null,
+      "suggested_code_family": "money_provision",
+      "rationale": "dry-run spillover H3",
+      "candidate": {
+        "topic_id": 190,
+        "taxonomy_main_id": "4.6",
+        "taxonomy_secondary_id": "8.3b",
+        "sexual_explicitness": "none",
+        "sexual_function": "none",
+        "heuristic_notes": "mechanic:domestic_care; proto:pay for; weak_proto:pay",
+        "n_signals": 3,
+        "source": "h3_full_corpus_material_discovery"
+      },
+      "model": "mistralai/Mistral-Nemo-Instruct-2407",
+      "dry_run": true,
+      "response": {
+        "topic_id": 190,
+        "relationship_directed_transfer": "unclear",
+        "provision_function": "money_provision",
+        "main_couple_target": "unclear",
+        "exclude_reason": "none",
+        "promote_to_full_H3_audit": true,
+        "include": true,
+        "supporting_cues": [
+          "mechanic:domestic_care; proto:pay for; weak_proto:pay"
+        ],
+        "rationale": "dry-run spillover H3",
+        "dry_run": true
+      }
+    },
+    {
+      "hypothesis": "H3",
+      "topic_id": 191,
+      "include": true,
+      "confidence": null,
+      "suggested_code_family": "money_provision",
+      "rationale": "dry-run spillover H3",
+      "candidate": {
+        "topic_id": 191,
+        "taxonomy_main_id": "6.2",
+        "taxonomy_secondary_id": "6.4",
+        "sexual_explicitness": "none",
+        "sexual_function": "none",
+        "heuristic_notes": "primary_leaf=6.2; secondary_leaf=6.4; proto:bills; weak_proto:job,pay",
+        "n_signals": 3,
+        "source": "h3_full_corpus_material_discovery"
+      },
+      "model": "mistralai/Mistral-Nemo-Instruct-2407",
+      "dry_run": true,
+      "response": {
+        "topic_id": 191,
+        "relationship_directed_transfer": "unclear",
+        "provision_function": "money_provision",
+        "main_couple_target": "unclear",
+        "exclude_reason": "none",
+        "promote_to_full_H3_audit": true,
+        "include": true,
+        "supporting_cues": [
+          "primary_leaf=6.2; secondary_leaf=6.4; proto:bills; weak_proto:job,pay"
+        ],
+        "rationale": "dry-run spillover H3",
+        "dry_run": true
+      }
+    },
+    {
+      "hypothesis": "H3",
+      "topic_id": 193,
+      "include": true,
+      "confidence": null,
+      "suggested_code_family": "money_provision",
+      "rationale": "dry-run spillover H3",
+      "candidate": {
+        "topic_id": 193,
+        "taxonomy_main_id": "4.6",
+        "taxonomy_secondary_id": "5.1",
+        "sexual_explicitness": "none",
+        "sexual_function": "none",
+        "heuristic_notes": "mechanic:domestic_care; secondary_leaf=5.1; weak_proto:house",
+        "n_signals": 3,
+        "source": "h3_full_corpus_material_discovery"
+      },
+      "model": "mistralai/Mistral-Nemo-Instruct-2407",
+      "dry_run": true,
+      "response": {
+        "topic_id": 193,
+        "relationship_directed_transfer": "unclear",
+        "provision_function": "money_provision",
+        "main_couple_target": "unclear",
+        "exclude_reason": "none",
+        "promote_to_full_H3_audit": true,
+        "include": true,
+        "supporting_cues": [
+          "mechanic:domestic_care; secondary_leaf=5.1; weak_proto:house"
+        ],
+        "rationale": "dry-run spillover H3",
+        "dry_run": true
+      }
+    },
+    {
+      "hypothesis": "H3",
+      "topic_id": 345,
+      "include": true,
+      "confidence": null,
+      "suggested_code_family": "money_provision",
+      "rationale": "dry-run spillover H3",
+      "candidate": {
+        "topic_id": 345,
+        "taxonomy_main_id": "7.4",
+        "taxonomy_secondary_id": "6.4",
+        "sexual_explicitness": "suggestive",
+        "sexual_function": "sex_without_commitment",
+        "heuristic_notes": "mechanic:economic_power; secondary_leaf=6.4; proto:shelter",
+        "n_signals": 3,
+        "source": "h3_full_corpus_material_discovery"
+      },
+      "model": "mistralai/Mistral-Nemo-Instruct-2407",
+      "dry_run": true,
+      "response": {
+        "topic_id": 345,
+        "relationship_directed_transfer": "unclear",
+        "provision_function": "money_provision",
+        "main_couple_target": "unclear",
+        "exclude_reason": "none",
+        "promote_to_full_H3_audit": true,
+        "include": true,
+        "supporting_cues": [
+          "mechanic:economic_power; secondary_leaf=6.4; proto:shelter"
+        ],
+        "rationale": "dry-run spillover H3",
+        "dry_run": true
+      }
+    }
+  ],
+  "dry_run": true,
+  "model": "mistralai/Mistral-Nemo-Instruct-2407",
+  "prompt_version": "1.0",
+  "already_material_topic_ids": [
+    17
+  ]
+}

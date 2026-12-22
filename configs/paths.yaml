@@ -1,0 +1,47 @@
+# Data paths configuration
+# All paths are relative to project root unless absolute
+
+data:
+  raw: "data/raw"
+  interim: "data/interim"
+  processed: "data/processed"
+
+# Input files
+inputs:
+  # Downloaded romance subsample v2 (EPUBs + mirrored subsampling CSVs)
+  romance_v2_corpus_root: "data/raw/romance_subdataset_downloaded_v2_full"
+  romance_v2_subsampling_metadata_dir: "data/raw/romance_subdataset_downloaded_v2_full/subsampling_metadata"
+  romance_v2_sentences_dir: "data/processed/romance_subdataset_downloaded_v2_sentences"
+  # Explicit train sentences CSV (defaults under romance_v2_sentences_dir if unset)
+  # v3: English-only filtered corpus (460 non-English books removed)
+  sentences_train_csv: "data/raw/romance_subdataset_filtered_v3/sentences_train.csv"
+  # Explicit eval (validation) split path used in new train/eval/test pipeline
+  sentences_val_csv: "data/raw/romance_subdataset_filtered_v3/sentences_val.csv"
+  # Explicit held-out test split path used by stage05b test holdout
+  sentences_test_csv: "data/raw/romance_subdataset_filtered_v3/sentences_test.csv"
+  # Timestamped BookNLP runs: data/interim/booknlp_character_runs/run_<UTC>/
+  booknlp_character_runs_parent: "data/interim/booknlp_character_runs"
+  # Optional: cache BookNLP downloaded models here instead of ~/.booknlp_models
+  booknlp_model_path: "data/interim/booknlp_models"
+  chapters_csv: "data/processed/chapters.csv"
+  chapters_subset_csv: "data/processed/chapters_subset_10000.csv"
+  goodreads_csv: "data/processed/goodreads.csv"
+  custom_stoplist: "data/processed/custom_stoplist.txt"
+  booknlp_dir: "data/interim/booknlp"
+  octis_dataset: "data/interim/octis"
+  # Legacy dataset path (for bertopic_runner compatibility)
+  processed_novels_sentences: "data/processed/chapters.csv"
+
+# Output directories
+outputs:
+  models: "models"
+  results: "results"
+  experiments: "results/experiments"
+  selection: "results/selection"
+  final_models: "models/final"
+  evaluation: "results/evaluation"
+  pareto: "results/stage04_selection"
+  topics: "results/topics"
+  figures: "results/figures"
+  logs: "logs"
+
