@@ -2,9 +2,9 @@
 
 **A Mixed-Methods Computational Analysis**
 
-This document provides an overview of the research methodology and findings. For implementation details, see **`results/reports/`** (markdown reports) and stage-specific documentation in [`src/`](src/). Original literary texts and excerpt-level evidence are not included in this public export; see [`DATA_AVAILABILITY.md`](DATA_AVAILABILITY.md).
+This document provides an overview of the research methodology and findings. For implementation details, see **`results/reports/`** (markdown reports) and stage-specific documentation in [`src/`](../src/). Original literary texts and excerpt-level evidence are not included in this public export; see [data availability](data-availability.md).
 
-The final analysis is a nine-notebook walkthrough in [`notebooks/07_analysis/`](notebooks/07_analysis/), starting from data foundations and ending with robustness. Read [its README](notebooks/07_analysis/README.md) first for the run order and the measurement decisions.
+The final analysis is a nine-notebook walkthrough in [`notebooks/07_analysis/`](../notebooks/07_analysis/), starting from data foundations and ending with robustness. Read [its README](../notebooks/07_analysis/README.md) first for the run order and the measurement decisions.
 
 Repository structure note: active pipeline packages stay at the `src/` root, while superseded migration-era modules are archived under `src/legacy/` for reproducibility. Stage utility scripts are colocated inside their stage folders (for example `src/stage02_preprocessing/scripts/`, `src/stage08_llm_labeling/scripts/`, and `src/stage10_correlation_analysis/scripts/`).
 
@@ -36,7 +36,7 @@ Question 3 turned out not to be answerable in this corpus: the final model conta
 
 Each hypothesis was specified in `configs/stage09/theory_aligned_index_schema.yaml` with a primary axis, then tested as specified. A **confirmed result** requires a measurable construct plus all three of: the predicted direction, a bootstrap confidence interval excluding zero, and |Cliff's δ| ≥ 0.11. Unmeasurable or thin constructs cannot be confirmed. The threshold was set before the tests ran; with roughly 5,000 books per tier (low 5,389 · mid 5,524 · high 5,086; analysis frame n = 15,999 books, 8,263 authors) statistical significance alone separates almost nothing.
 
-Stage 10 tested taxonomy-leaf composites directly. Stage 11 (17 contextual-audit notebooks in [`notebooks/08_refined_construct_analysis/`](notebooks/08_refined_construct_analysis/)) froze a dictionary of contextually validated constructs and re-tested. The **Stage 11 column is the final confirmatory source**; NB13 also publishes a [post-freeze claim hierarchy](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/post_freeze_claim_hierarchy.parquet) (confirmatory / qualified / open / unmeasurable / unsupported) and a [robustness traffic light](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/robustness_traffic_light.parquet) that gates the component-level claims below.
+Stage 10 tested taxonomy-leaf composites directly. Stage 11 (17 contextual-audit notebooks in [`notebooks/08_refined_construct_analysis/`](../notebooks/08_refined_construct_analysis/)) froze a dictionary of contextually validated constructs and re-tested. The **Stage 11 column is the final confirmatory source**; NB13 also publishes a [post-freeze claim hierarchy](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/post_freeze_claim_hierarchy.parquet) (confirmatory / qualified / open / unmeasurable / unsupported) and a [robustness traffic light](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/robustness_traffic_light.parquet) that gates the component-level claims below.
 
 | # | Hypothesis | Stage 10 (taxonomy baseline) | Stage 11 (contextually refined) |
 |---|---|---|---|
@@ -47,7 +47,7 @@ Stage 10 tested taxonomy-leaf composites directly. Stage 11 (17 contextual-audit
 | H5 | **Darkness vs Tenderness** | **No reliable effect** (δ = +0.012) | **Contradicted** (δ = −0.031) |
 | H6 | **Narrative Arc** | **Partly supported** (δ = +0.044) | **Contradicted** (δ = −0.053) |
 
-Stage 10 tests: [`notebooks/07_analysis/05_hypothesis_tests.ipynb`](notebooks/07_analysis/05_hypothesis_tests.ipynb). Stage 11 final verdicts: [`final_verdict_table.md`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/final_verdict_table.md). Side-by-side comparison: [`stage10_vs_final_side_by_side.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/stage10_vs_final_side_by_side.parquet).
+Stage 10 tests: [`notebooks/07_analysis/05_hypothesis_tests.ipynb`](../notebooks/07_analysis/05_hypothesis_tests.ipynb). Stage 11 final verdicts: [`final_verdict_table.md`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/final_verdict_table.md). Side-by-side comparison: [`stage10_vs_final_side_by_side.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/stage10_vs_final_side_by_side.parquet).
 
 Macro-axis notes (v2.4): Full schema in `configs/stage09/theory_aligned_index_schema.yaml`. Taxonomy v2.4 in `configs/stage09/romance_corpus_taxonomy_v2.yaml`. **Axis-bearing IDs** (narrow allowlist for Stage10 hypotheses) are separate from the full leaf taxonomy used in Stage09 classification — context labels (1.x, 6.1b, 8.x, 9.x, 10.x, `uncertain_interpretable`) are mappable but excluded from macro axes. **`3.3`** is exploratory-only (`AX_internal_ambivalence` for H5/H6). Three intimacy axes for H1 (exploratory): **`AX_everyday_intimacy_emotional_safety`** (core 4.2+4.6+2.2 only); **`AX_sexual_tension_explicit_intimacy`** (2.1+2.3+2.4+2.5); **`AX_coercion_risk_watchlist`** (7.4+7.2; manual review). Also: `AX_status_power` (6.1a+6.6+6.7), `AX_economic_dependency` (6.4), `AX_love_over_sex`, `AX_attraction` (2.1). Stage08 `axis_hint=no_hypothesis_signal` is a weak routing hint only. Design memos: `results/reports/stage09/taxonomy_v23_axis_context_design.md`, `taxonomy_v24_heuristic_hardening.md`.
 
@@ -57,7 +57,7 @@ Macro-axis notes (v2.4): Full schema in `configs/stage09/theory_aligned_index_sc
 
 ### Corpus (primary): `romance_subdataset_filtered_v3`
 
-The active modeling corpus lives under **`data/raw/romance_subdataset_filtered_v3/`**. It is the **English-only v3** cohort. Language detection on 16,460 books found **16,002** primary-English detections. The keep rule is `primary_lang == en` and `confidence >= 0.6` ([`scripts/data/detect_non_english_books.py`](scripts/data/detect_non_english_books.py), [`v3_filtering_manifest.json`](data/raw/romance_subdataset_filtered_v3/v3_filtering_manifest.json)). That retained **16,000** books and excluded **460**: 458 non-English books plus two English detections below the confidence threshold. The excluded Goodreads work IDs are omitted from this public export. The local `language_analysis.csv` used for this reconstruction is gitignored. Upstream EPUBs and the full v2 cohort remain under **`data/raw/romance_subdataset_downloaded_v2_full/`** (the v2 sampling note is not redistributed with the private corpus files).
+The active modeling corpus lives under **`data/raw/romance_subdataset_filtered_v3/`**. It is the **English-only v3** cohort. Language detection on 16,460 books found **16,002** primary-English detections. The keep rule is `primary_lang == en` and `confidence >= 0.6` ([`scripts/data/detect_non_english_books.py`](../scripts/data/detect_non_english_books.py), [`v3_filtering_manifest.json`](../data/raw/romance_subdataset_filtered_v3/v3_filtering_manifest.json)). That retained **16,000** books and excluded **460**: 458 non-English books plus two English detections below the confidence threshold. The excluded Goodreads work IDs are omitted from this public export. The local `language_analysis.csv` used for this reconstruction is gitignored. Upstream EPUBs and the full v2 cohort remain under **`data/raw/romance_subdataset_downloaded_v2_full/`** (the v2 sampling note is not redistributed with the private corpus files).
 
 - **16,000** works kept (16,460 analyzed; 16,002 English detections; 460 excluded)
 - **8,264** distinct authors (`author_id` in metadata)
@@ -76,7 +76,7 @@ Each cohort row includes aggregated Goodreads-style fields from the design frame
 
 Metadata tables: `data/raw/romance_subdataset_filtered_v3/subsampling_metadata/romance_subdataset_filtered_v3_full.csv`.
 
-**Analysis frame (Stage 10 / Stage 11):** one work with no interpretable text is dropped ([`foundations_summary.parquet`](results/stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/00_data_foundations/tables/foundations_summary.parquet), [`integrity_checks.parquet`](results/stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/00_data_foundations/tables/integrity_checks.parquet)), leaving **n = 15,999 books** and **8,263 authors** in the confirmatory frame. In the committed analysis frame that excluded work has `n_sentences = 1`, `analysable = False`, and low-tier membership; integrity checks report no missing ratings. The 16,000-book descriptive low-tier count is therefore 5,390, and the analysis low-tier count is 5,389. Tier splits in the analysis frame are **low = 5,389 · mid = 5,524 · high = 5,086** (NB13 [`sanity_summary.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/sanity_summary.parquet), [`tier_sizes.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/tier_sizes.parquet)).
+**Analysis frame (Stage 10 / Stage 11):** one work with no interpretable text is dropped ([`foundations_summary.parquet`](../results/stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/00_data_foundations/tables/foundations_summary.parquet), [`integrity_checks.parquet`](../results/stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/00_data_foundations/tables/integrity_checks.parquet)), leaving **n = 15,999 books** and **8,263 authors** in the confirmatory frame. In the committed analysis frame that excluded work has `n_sentences = 1`, `analysable = False`, and low-tier membership; integrity checks report no missing ratings. The 16,000-book descriptive low-tier count is therefore 5,390, and the analysis low-tier count is 5,389. Tier splits in the analysis frame are **low = 5,389 · mid = 5,524 · high = 5,086** (NB13 [`sanity_summary.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/sanity_summary.parquet), [`tier_sizes.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/tier_sizes.parquet)).
 
 ### On-disk layout (Stages 01–05b)
 
@@ -109,7 +109,7 @@ Stages 01–02 do not write pipeline outputs under `results/` except optional do
   - `paraphrase-mpnet-base-v2` (Yang et al., 2020)
   - `paraphrase-MiniLM-L6-v2` (Wang et al., 2020)
 - UMAP, HDBSCAN, and vectorizer parameters
-- Saved portfolio extract: **480** search trials (160 per embedding family) in [`results/portfolio/model_selection_trials.csv`](results/portfolio/model_selection_trials.csv). Call-count settings differ by config generation (`configs/stage03/`); v3 templates use 130 calls, later v4 phase configs use their own budgets.
+- Saved portfolio extract: **480** search trials (160 per embedding family) in [`results/portfolio/model_selection_trials.csv`](../results/portfolio/model_selection_trials.csv). Call-count settings differ by config generation (`configs/stage03/`); v3 templates use 130 calls, later v4 phase configs use their own budgets.
 
 **Model Selection**: Pareto efficiency analysis balancing coherence and diversity. Embedding priors were informed by a **100-book billionaire pretest**; taxonomy v2 and composite luxury indices were recalibrated for the **multi-genre v3 corpus** (no single billionaire-lifestyle topic expected).
 
@@ -121,18 +121,18 @@ See `results/reports/stage03/stage03_stratified_fit_sample_design.md` and `resul
 
 **Character name exclusion** (Stage 02): Person-like tokens are extracted from sentence CSVs and merged (deduplicated) into `data/processed/custom_stoplist.txt` with a timestamped backup, so topic models can down-weight named-entity co-occurrence alongside generic English stopwords.
 
-Two extractors are implemented in [`src/stage02_preprocessing/`](src/stage02_preprocessing/):
+Two extractors are implemented in [`src/stage02_preprocessing/`](../src/stage02_preprocessing/):
 
 - **Production path — spaCy fast** (`extract_character_names_spacy_fast.py`): scans `sentences_{train,val,test}.csv` in resumable chunks (`--run-id`, `--resume`, `--max-chunks-per-run`); filters by global/book frequency; merges per split into the shared stoplist. Completed runs on the v2 sentence tables (`spacy_fast_full`, `spacy_fast_val`, `spacy_fast_test`) appended **~72.7k** deduplicated tokens total (**69,528** train + **1,254** val + **1,963** test new lines).
 - **BookNLP path** (`extract_character_names_booknlp.py`): reconstructs per-work `.txt` from sentence CSVs, runs [BookNLP](https://github.com/booknlp/booknlp) (`entity` pipeline, `small` model by default), and merges `PER` / `PROP` surface forms from `.entities` (optional richer `--pipeline entity,quote,coref`). Supports sharding, ETA probes, and stratified `--stoplist-sample-books` for single-GPU runs.
 
-Post-merge audit: [`src/stage02_preprocessing/scripts/audit_stoplist_non_names.py`](src/stage02_preprocessing/scripts/audit_stoplist_non_names.py) flags likely non-name entries (Zipf frequency + optional spaCy person probe).
+Post-merge audit: [`src/stage02_preprocessing/scripts/audit_stoplist_non_names.py`](../src/stage02_preprocessing/scripts/audit_stoplist_non_names.py) flags likely non-name entries (Zipf frequency + optional spaCy person probe).
 
 ### 2. LLM-Based Topic Labeling
 
 **Challenge**: Topic models produce keyword lists requiring human interpretation. Manual labeling is impractical at scale (N topics).
 
-**Solution**: LLM-assisted labeling through the OpenRouter API. The call_49 production labels used in the current analysis were produced with `anthropic/claude-sonnet-4.6` ([`results/reports/stage08/stage08_label_qc_call49.md`](results/reports/stage08/stage08_label_qc_call49.md)). Stage 11 contextual audits used `mistralai/Mistral-Nemo-Instruct-2407`.
+**Solution**: LLM-assisted labeling through the OpenRouter API. The call_49 production labels used in the current analysis were produced with `anthropic/claude-sonnet-4.6` ([`results/reports/stage08/stage08_label_qc_call49.md`](../results/reports/stage08/stage08_label_qc_call49.md)). Stage 11 contextual audits used `mistralai/Mistral-Nemo-Instruct-2407`.
 
 **Key Design Decisions**:
 - **Representative snippets**: Actual document excerpts provide scene-level context beyond keywords
@@ -171,7 +171,7 @@ Topics are mapped to two theoretical frameworks via zero-shot classification:
 
 ### 4. Statistical Analysis
 
-Design and rationale: [`configs/stage10/final_analysis.yaml`](configs/stage10/final_analysis.yaml). Stage 10 walkthrough: [`notebooks/07_analysis/`](notebooks/07_analysis/). Stage 11 refined tests: [`notebooks/08_refined_construct_analysis/13_final_statistical_tests.ipynb`](notebooks/08_refined_construct_analysis/13_final_statistical_tests.ipynb).
+Design and rationale: [`configs/stage10/final_analysis.yaml`](../configs/stage10/final_analysis.yaml). Stage 10 walkthrough: [`notebooks/07_analysis/`](../notebooks/07_analysis/). Stage 11 refined tests: [`notebooks/08_refined_construct_analysis/13_final_statistical_tests.ipynb`](../notebooks/08_refined_construct_analysis/13_final_statistical_tests.ipynb).
 
 **Hard topic assignments, not soft probabilities.** A book's measure for a topic is the share of its sentences whose argmax topic is that topic — read directly as "3.3% of this book's sentences". Averaging 374 probabilities over ~6,000 sentences per book leaves a median per-topic coefficient of variation of 0.087; hard counts give 0.898, roughly 10× more between-book signal, at the cost of the 0.74% of sentences assigned to the outlier topic. The soft tables are retained as a robustness comparison.
 
@@ -181,13 +181,13 @@ Design and rationale: [`configs/stage10/final_analysis.yaml`](configs/stage10/fi
 - **Perceived quality** — `average_rating_weighted_mean`, Bayesian-shrunk as `(v·R + m·C)/(v + m)` with `m` = 263 (corpus median rating count) and `C` = 3.910; fit weighted by `v/(v+m)`
 - **Reach** — `log1p(ratings_count_sum)`
 
-They correlate at only Pearson r = **0.206** shrunk (**0.124** raw), Spearman ρ = 0.156 shrunk — under 5% shared variance, which is the empirical justification for not collapsing them into one "success" variable (NB16 [`channel_correlations.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/channel_correlations.parquet)).
+They correlate at only Pearson r = **0.206** shrunk (**0.124** raw), Spearman ρ = 0.156 shrunk — under 5% shared variance, which is the empirical justification for not collapsing them into one "success" variable (NB16 [`channel_correlations.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/channel_correlations.parquet)).
 
 **Multiplicity and effect sizes.** Benjamini–Hochberg within each family separately (348 topics, ~45 leaves, ~11 main groups, 28 axes, 6 hypotheses); Holm within pairwise contrast families. Interpretation is gated on effect size and bootstrap CI, not p-values: with 5,389 / 5,524 / 5,086 books per tier, 282 of 369 topics survive FDR while only 38 reach |Cliff's δ| ≥ 0.11. Reported as a funnel rather than a p-value list.
 
 **Author and series confounding.** 5,353 of 8,264 authors have a single book, so author fixed effects are infeasible. Cluster-robust standard errors by author, 2,000-replicate cluster bootstrap, leave-one-author-out for headline results, per-topic author-dominance flags, and series as an alternative clustering level.
 
-**Predictive check.** GroupKFold by author, 5 folds × 20 repeats: themes plus controls reach held-out R² = 0.110 against 0.097 for controls alone (length, year, genre). Themes add about 0.013 — real, positive in 99 of 100 folds, and small. Source: [`predictive_check_summary.parquet`](results/stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/05_hypothesis_tests/tables/predictive_check_summary.parquet).
+**Predictive check.** GroupKFold by author, 5 folds × 20 repeats: themes plus controls reach held-out R² = 0.110 against 0.097 for controls alone (length, year, genre). Themes add about 0.013 — real, positive in 99 of 100 folds, and small. Source: [`predictive_check_summary.parquet`](../results/stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/05_hypothesis_tests/tables/predictive_check_summary.parquet).
 
 **Narrative arc.** Within-book tertile deltas (begin/middle/end), which remove all book-level confounds by construction, plus a version renormalised within the relationship-leaf group to separate genuine reallocation from the compositional rise that affects every relational category at a book's end.
 
@@ -212,7 +212,7 @@ They correlate at only Pearson r = **0.206** shrunk (**0.124** raw), Spearman ρ
 | 10 Correlation Analysis | `stage10_correlation_analysis` | Hard-assignment aggregation to book/tertile/chapter, the book analysis frame, and the statistics library behind `notebooks/07_analysis/` |
 | 11 Refined Construct Analysis | `stage11_refined_construct_analysis` | Contextual audit of H1–H6 operationalizations (17 notebooks); dictionary freeze; refined hypothesis tests; post-freeze claim hierarchy; exploratory emotion/embodiment/social-world and quality-vs-reach analyses |
 
-See [`results/reports/`](results/reports/README.md) for stage memos that are present in this checkout. The older `results/reports/01_stage_reports/` path is not in the current tree.
+See [`results/reports/`](../results/reports/README.md) for stage memos that are present in this checkout. The older `results/reports/01_stage_reports/` path is not in the current tree.
 
 ---
 
@@ -234,7 +234,7 @@ Under Stage 11 refined measurement, two hypotheses became unmeasurable (H2, H3),
 | H5 | `RLR_darkness_vs_tenderness` | **−0.031** | viable | Contradicted |
 | H6 | `RARC` (refined arc contrast) | **−0.053** | viable | Contradicted |
 
-Source: NB13 [`primary_h1_h6_table.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/primary_h1_h6_table.parquet), [`final_verdict_table.md`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/final_verdict_table.md). Non-confirmation is not evidence that the underlying literary relationships are absent.
+Source: NB13 [`primary_h1_h6_table.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/primary_h1_h6_table.parquet), [`final_verdict_table.md`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/final_verdict_table.md). Non-confirmation is not evidence that the underlying literary relationships are absent.
 
 ### Component-level effects that clear the gate
 
@@ -249,7 +249,7 @@ Five refined narrative-function components have |δ| ≥ 0.11 with CIs excluding
 | External danger / crisis (`RAX_external_danger_crisis`) | **+0.116** | [+0.089, +0.143] | ✓ strong overall; one specification has \|δ\| = 0.088 | Threat, weapons, chases from outside the couple |
 | Explicit sex (`RAX_explicit_sex`) | −0.075 | [−0.104, −0.044] | ⚠ moderate | Directional, below gate; listed for context only |
 
-Source: NB13 [`component_effects.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/component_effects.parquet), [`robustness_traffic_light.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/robustness_traffic_light.parquet).
+Source: NB13 [`component_effects.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/component_effects.parquet), [`robustness_traffic_light.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/robustness_traffic_light.parquet).
 
 Composite axes cancel because their components compete for the same compositional budget: H5 darkness-vs-tenderness composite δ = −0.031 hides tenderness core +0.135 *and* external danger +0.116. The composite tests the balance; the components test the components. Both are informative when reported honestly.
 
@@ -257,7 +257,7 @@ Composite axes cancel because their components compete for the same compositiona
 
 NB16 relates refined constructs separately to Bayesian-shrunk rating (quality) and `log1p(ratings_count_sum)` (reach). Coefficients below are standardized partial betas from the currently tracked **76-feature** tables. A later **74-feature** snapshot also exists; see [the comparison](#nb16-76-feature-and-74-feature-regressions) before treating any two-channel estimate as settled.
 
-Channel pattern counts on the 76-feature tables (NB16 [`channel_pattern_counts.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/channel_pattern_counts.parquet)):
+Channel pattern counts on the 76-feature tables (NB16 [`channel_pattern_counts.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/channel_pattern_counts.parquet)):
 
 | Pattern | n features |
 |---|---|
@@ -274,7 +274,7 @@ A channel-specific pattern means the saved BH-adjusted *p* < .05 and the interva
 - Grooming / self-presentation: appreciation β = **−0.152** [−0.186, −0.117] vs reach β = **+0.070** [+0.049, +0.092]
 - Body grooming (EES, exploratory): appreciation β = **−0.117** vs reach β = **+0.064**
 
-The figure for this contrast is [`grooming_quality_reach_coefficients.png`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.png). It is drawn from the tracked 76-feature Parquet table. For these two grooming constructs, the saved coefficients and intervals are identical in the 74-feature snapshot; the two models are otherwise not identical.
+The detailed figure for this contrast is [`grooming_quality_reach_coefficients.png`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.png). The compact README version is [`docs/figures/grooming_readme.png`](figures/grooming_readme.png), drawn by [`scripts/portfolio/plot_grooming_readme.py`](../scripts/portfolio/plot_grooming_readme.py) from the same tracked 76-feature Parquet table. For these two grooming constructs, the saved coefficients and intervals are identical in the 74-feature snapshot; the two models are otherwise not identical.
 
 **Version-sensitive examples from the 76-feature tables** (do not treat as stable until the 74-feature discrepancy is resolved by an input-pinned rerun):
 
@@ -283,9 +283,9 @@ The figure for this contrast is [`grooming_quality_reach_coefficients.png`](resu
 - Relational darkness: reach β = **+0.088** (identical on both saved shortlists)
 - Enacted protection: appreciation β = **+0.109** (quality-only on the 76-feature tables; measurement gate is thin)
 
-Residual quadrants (after removing length/era/genre controls): 4,383 "stars" (high quality, high reach), 3,617 "hidden gems" (high quality, low reach), 3,617 "popular but poor," 4,382 "low-low" (NB16 [`residual_quadrant_counts.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/residual_quadrant_counts.parquet)). Treating "success" as one variable would average these apart.
+Residual quadrants (after removing length/era/genre controls): 4,383 "stars" (high quality, high reach), 3,617 "hidden gems" (high quality, low reach), 3,617 "popular but poor," 4,382 "low-low" (NB16 [`residual_quadrant_counts.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/residual_quadrant_counts.parquet)). Treating "success" as one variable would average these apart.
 
-Source: NB16 [`presentation_quality_reach_shortlist.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/presentation_quality_reach_shortlist.parquet), [`refined_two_channel_betas_wide.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/refined_two_channel_betas_wide.parquet), and [`synthesis_quality_reach.md`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/synthesis_quality_reach.md).
+Source: NB16 [`presentation_quality_reach_shortlist.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/presentation_quality_reach_shortlist.parquet), [`refined_two_channel_betas_wide.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/refined_two_channel_betas_wide.parquet), and [`synthesis_quality_reach.md`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/synthesis_quality_reach.md).
 
 ### NB16 76-feature and 74-feature regressions
 
@@ -316,7 +316,7 @@ Known reproducibility limits: the later snapshot change occurred even though fit
 
 Local CSV files must not be mixed with tracked Parquet. `load_notebook_table()` prefers Parquet when both exist, but several presentation scripts read NB16 CSV paths directly. Run `python scripts/portfolio/check_nb16_csv_parquet_snapshot.py` before using local tables. The README figure reads only `refined_two_channel_betas_wide.parquet`.
 
-Sources: [`results/portfolio/nb16_reconciliation.md`](results/portfolio/nb16_reconciliation.md), [`nb16_reconciliation.json`](results/portfolio/nb16_reconciliation.json), [`nb16_pattern_comparison.csv`](results/portfolio/nb16_pattern_comparison.csv).
+Sources: [`results/portfolio/nb16_reconciliation.md`](../results/portfolio/nb16_reconciliation.md), [`nb16_reconciliation.json`](../results/portfolio/nb16_reconciliation.json), [`nb16_pattern_comparison.csv`](../results/portfolio/nb16_pattern_comparison.csv).
 
 Coefficients that are identical across both snapshots, including intervals:
 
@@ -332,7 +332,7 @@ Coefficients that are identical across both snapshots, including intervals:
 | Taxonomy richness (`n_eff`) | +0.009 | +0.043 |
 | Supportive social world | +0.048 | +0.075 |
 
-Source: [`results/portfolio/nb16_recovered_shortlist.csv`](results/portfolio/nb16_recovered_shortlist.csv). Identical saved outputs are not an independent replication.
+Source: [`results/portfolio/nb16_recovered_shortlist.csv`](../results/portfolio/nb16_recovered_shortlist.csv). Identical saved outputs are not an independent replication.
 
 Coefficients that change across snapshots:
 
@@ -350,7 +350,7 @@ The 76-versus-74 difference is a change in measurement gates and therefore in wh
 
 ### Themes explain little of the variance, and that is a finding
 
-Themes add roughly 0.013 to held-out R² over length, year and genre alone (0.097 → 0.110) — positive in 99 of 100 folds, so real, and small ([`predictive_check_summary.parquet`](results/stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/05_hypothesis_tests/tables/predictive_check_summary.parquet)). Most of what makes a romance novel well-rated is not what it is about. A corpus of 16,000 books does not buy large effects here; it buys the ability to state confidently that the effects are small.
+Themes add roughly 0.013 to held-out R² over length, year and genre alone (0.097 → 0.110) — positive in 99 of 100 folds, so real, and small ([`predictive_check_summary.parquet`](../results/stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/05_hypothesis_tests/tables/predictive_check_summary.parquet)). Most of what makes a romance novel well-rated is not what it is about. A corpus of 16,000 books does not buy large effects here; it buys the ability to state confidently that the effects are small.
 
 ### Measurement findings that changed the interpretation
 
@@ -380,7 +380,7 @@ Before refinement, taxonomy-leaf effects gave the following headlines. These are
 | Emotional safety and caretaking (`4.6`, 30 topics) | +0.092 | Splits into `RAX_emotional_reassurance` (+0.136, strong) and neutral practical care |
 | Couple conflict and breakup threats (`4.4`) | −0.031 | Absorbed into `RAX_relational_darkness` (+0.065, directional) |
 
-Full Stage 10 results, tables and figures: [`notebooks/07_analysis/`](notebooks/07_analysis/) and `results/stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/`.
+Full Stage 10 results, tables and figures: [`notebooks/07_analysis/`](../notebooks/07_analysis/) and `results/stage10_correlation_analysis/v4_l12_granular_final_call49/notebook_analysis/`.
 
 ### Stage 11: contextual refinement changed the conclusions
 
@@ -392,15 +392,15 @@ Stage 11 audited every hypothesis operationalization by close-reading the topics
 
 3. **Component-level signals persisted.** The strongest topic-level effects (external danger δ = +0.116, appearance/grooming δ = −0.142, tenderness δ = +0.135, emotional reassurance δ = +0.136) survived refinement and remain robust across specifications. These are confirmatory *component* effects, not confirmation of the parent H1–H6 hypotheses.
 
-The post-freeze claim hierarchy (confirmatory / qualified / open / unmeasurable / unsupported), robustness traffic light, and full Stage 10 vs Stage 11 side-by-side are in [`results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/).
+The post-freeze claim hierarchy (confirmatory / qualified / open / unmeasurable / unsupported), robustness traffic light, and full Stage 10 vs Stage 11 side-by-side are in [`results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/).
 
 ### Exploratory extensions (NB14 attention shifts, NB15 EES post-hoc)
 
 Below are **exploratory** patterns from Stage 11 auxiliary notebooks. They do not change any H1–H6 verdict and are not confirmatory.
 
-**Attention shifts (NB14, [`attention_waterfall.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/14_exploratory_presentation_results/tables/attention_waterfall.parquet))** — exploratory tier-mean share differences, not a confirmatory test. The currently tracked table requires further validation and is not an established result. In that table, tenderness and non-explicit affection share the same values, and explicit-sex / repair rows are zero. Repair is zero in the committed analysis frame as well. Tenderness, affection, and explicit sex are not zero or identical in the committed frame; those committed-frame means match the August waterfall, while the current tracked table matches the locally modified frame. See [`results/portfolio/nb14_waterfall_validation.md`](results/portfolio/nb14_waterfall_validation.md) and [`results/portfolio/nb14_nb15_content_audit.md`](results/portfolio/nb14_nb15_content_audit.md).
+**Attention shifts (NB14, [`attention_waterfall.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/14_exploratory_presentation_results/tables/attention_waterfall.parquet))** — exploratory tier-mean share differences, not a confirmatory test. The currently tracked table requires further validation and is not an established result. In that table, tenderness and non-explicit affection share the same values, and explicit-sex / repair rows are zero. Repair is zero in the committed analysis frame as well. Tenderness, affection, and explicit sex are not zero or identical in the committed frame; those committed-frame means match the August waterfall, while the current tracked table matches the locally modified frame. See [`results/portfolio/nb14_waterfall_validation.md`](../results/portfolio/nb14_waterfall_validation.md) and [`results/portfolio/nb14_nb15_content_audit.md`](../results/portfolio/nb14_nb15_content_audit.md).
 
-**Emotion / embodiment / social-world exploration (NB15, [`integrated_summary_effects.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/15_emotion_embodiment_social_world_exploration/tables/integrated_summary_effects.parquet))** — dictionary-driven post-hoc constructs. Displayed NB15 tables agreed across the August/September snapshots, but several constructs remain semantically mixed; see the NB14–15 content audit.
+**Emotion / embodiment / social-world exploration (NB15, [`integrated_summary_effects.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/15_emotion_embodiment_social_world_exploration/tables/integrated_summary_effects.parquet))** — dictionary-driven post-hoc constructs. Displayed NB15 tables agreed across the August/September snapshots, but several constructs remain semantically mixed; see the NB14–15 content audit.
 
 - **Body grooming** δ = **−0.130** (approaches gate; consistent with grooming-as-negative signal)
 - **Body markings** δ = **+0.098** (scars, tattoos as narrative-relevant embodiment)
@@ -409,7 +409,7 @@ Below are **exploratory** patterns from Stage 11 auxiliary notebooks. They do no
 - **Visible affect** δ = +0.070, **co-regulation** δ = +0.068, **physiological arousal** δ = +0.067 — the emotion cluster of high-rated romance is expressive and interactive
 - **Family presence** δ = +0.046 (below gate but consistent)
 
-**Thematic richness (NB14 [`thematic_richness_cliffs_delta.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/14_exploratory_presentation_results/tables/thematic_richness_cliffs_delta.parquet))** shows a positive tier-level rating association for taxonomy diversity (n_eff, δ = +0.140) and for fine-topic diversity (δ = +0.244). The adjusted two-channel coefficients for taxonomy richness are weak: β = +0.009 quality / +0.043 reach. Topic- and leaf-level richness estimates agreed across the saved August/September revisions; construct-level richness did not.
+**Thematic richness (NB14 [`thematic_richness_cliffs_delta.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/14_exploratory_presentation_results/tables/thematic_richness_cliffs_delta.parquet))** shows a positive tier-level rating association for taxonomy diversity (n_eff, δ = +0.140) and for fine-topic diversity (δ = +0.244). The adjusted two-channel coefficients for taxonomy richness are weak: β = +0.009 quality / +0.043 reach. Topic- and leaf-level richness estimates agreed across the saved August/September revisions; construct-level richness did not.
 
 Labelled **EXPLORATORY** because: NB15 constructs are provisional pending human freeze; NB14 attention shifts are tier-mean descriptive statistics without hypothesis pre-registration; both are excluded from confirmatory claims about H1–H6.
 
@@ -466,14 +466,14 @@ Terragni, S., et al. (2021). OCTIS: Comparing and optimizing topic models is sim
 
 | Topic | Location |
 |-------|----------|
-| Stages 01–02 (ingestion, stoplist) | [`src/stage01_ingestion/README.md`](src/stage01_ingestion/README.md), [`src/stage02_preprocessing/README.md`](src/stage02_preprocessing/README.md) |
-| Stages 03–05b (train / select / fit / test) | [`src/stage03_train/PIPELINE_OVERVIEW.md`](src/stage03_train/PIPELINE_OVERVIEW.md) |
-| Final analysis walkthrough (nine notebooks) | [`notebooks/07_analysis/README.md`](notebooks/07_analysis/README.md) |
-| Stage 10 code and design | [`src/stage10_correlation_analysis/README.md`](src/stage10_correlation_analysis/README.md) |
-| Stage 11 refined construct analysis | [`notebooks/08_refined_construct_analysis/README.md`](notebooks/08_refined_construct_analysis/README.md), [`final_verdict_table.md`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/final_verdict_table.md), [`post_freeze_claim_hierarchy.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/post_freeze_claim_hierarchy.parquet), [`synthesis_quality_reach.md`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/synthesis_quality_reach.md) |
-| Presentation review notebook | [`notebooks/09_presentation/00_presentation_review.ipynb`](notebooks/09_presentation/00_presentation_review.ipynb), [`notebooks/09_presentation/README.md`](notebooks/09_presentation/README.md) |
-| Stage 09 mapping quality | [`results/reports/stage09/`](results/reports/stage09/) |
-| Stage methodology memos | [`results/reports/`](results/reports/README.md) |
-| Hypothesis testing results | [`notebooks/07_analysis/05_hypothesis_tests.ipynb`](notebooks/07_analysis/05_hypothesis_tests.ipynb), [`final_verdict_table.md`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/final_verdict_table.md) |
-| LLM labeling methodology | [`results/reports/stage08/`](results/reports/stage08/), [`src/stage08_llm_labeling/README.md`](src/stage08_llm_labeling/README.md) |
-| Implementation details | [`src/`](src/) stage READMEs |
+| Stages 01–02 (ingestion, stoplist) | [`src/stage01_ingestion/README.md`](../src/stage01_ingestion/README.md), [`src/stage02_preprocessing/README.md`](../src/stage02_preprocessing/README.md) |
+| Stages 03–05b (train / select / fit / test) | [`src/stage03_train/PIPELINE_OVERVIEW.md`](../src/stage03_train/PIPELINE_OVERVIEW.md) |
+| Final analysis walkthrough (nine notebooks) | [`notebooks/07_analysis/README.md`](../notebooks/07_analysis/README.md) |
+| Stage 10 code and design | [`src/stage10_correlation_analysis/README.md`](../src/stage10_correlation_analysis/README.md) |
+| Stage 11 refined construct analysis | [`notebooks/08_refined_construct_analysis/README.md`](../notebooks/08_refined_construct_analysis/README.md), [`final_verdict_table.md`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/final_verdict_table.md), [`post_freeze_claim_hierarchy.parquet`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/post_freeze_claim_hierarchy.parquet), [`synthesis_quality_reach.md`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/tables/synthesis_quality_reach.md) |
+| Presentation review notebook | [`notebooks/09_presentation/00_presentation_review.ipynb`](../notebooks/09_presentation/00_presentation_review.ipynb), [`notebooks/09_presentation/README.md`](../notebooks/09_presentation/README.md) |
+| Stage 09 mapping quality | [`results/reports/stage09/`](../results/reports/stage09/) |
+| Stage methodology memos | [`results/reports/`](../results/reports/README.md) |
+| Hypothesis testing results | [`notebooks/07_analysis/05_hypothesis_tests.ipynb`](../notebooks/07_analysis/05_hypothesis_tests.ipynb), [`final_verdict_table.md`](../results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/final_verdict_table.md) |
+| LLM labeling methodology | [`results/reports/stage08/`](../results/reports/stage08/), [`src/stage08_llm_labeling/README.md`](../src/stage08_llm_labeling/README.md) |
+| Implementation details | [`src/`](../src/) stage READMEs |

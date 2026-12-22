@@ -10,7 +10,7 @@ This note justifies the Bayesian-optimization search space used for Stage 03 BER
 
 ## 1. Pretest evidence (smaller billionaire-romance corpus)
 
-The embedding-model shortlist and the parameter prior come from a Pareto analysis on a smaller corpus of **100 "billionaire" romance novels** (an earlier, separate project). That pretest is referenced across this repo (`SCIENTIFIC_README.md`, `src/stage03_train/PIPELINE_OVERVIEW.md`, `src/stage03_train/CODE_PLAN.md`); its raw trial logs are **not** vendored into this repository, so the values below are reproduced from the pretest report.
+The embedding-model shortlist and the parameter prior come from a Pareto analysis on a smaller corpus of **100 "billionaire" romance novels** (an earlier, separate project). That pretest is referenced across this repo (`docs/research-methodology.md`, `src/stage03_train/PIPELINE_OVERVIEW.md`, `src/stage03_train/CODE_PLAN.md`); its raw trial logs are **not** vendored into this repository, so the values below are reproduced from the pretest report.
 
 ### 1.1 Selected configuration
 

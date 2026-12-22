@@ -45,13 +45,17 @@ Inspection of saved aggregate results does not require the novels. Rebuilding em
 Reviewed working-tree files included in this export:
 
 - `README.md`
-- `SCIENTIFIC_README.md`
+- `docs/research-methodology.md`
+- `docs/reproducibility.md`
 - `src/stage01_ingestion/README.md`
 - `src/stage02_preprocessing/README.md`
+- `results/README.md`
 - `results/reports/README.md`
 - `scripts/portfolio/plot_grooming_quality_reach.py`
+- `scripts/portfolio/plot_grooming_readme.py`
 - `scripts/portfolio/check_nb16_csv_parquet_snapshot.py`
 - `results/portfolio/nb14_waterfall_validation.md`
+- `docs/figures/grooming_readme.png`
 - `results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.png`
 - `results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.svg`
 - `results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/16_refined_goodreads_quality_reach/figures/grooming_quality_reach_coefficients.json`

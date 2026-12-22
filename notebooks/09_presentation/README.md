@@ -18,7 +18,7 @@ Outputs:
 - Figures: `results/presentation/final_v1/figures/slide*.png|svg|pdf`
 - Data: `results/presentation/final_v1/data/`
 - Manifests: `results/presentation/final_v1/manifests/`
-- Review figures: `results/presentation/final_v1/review/figures/`
+- Colour-vision QA note: `results/presentation/final_v1/review/palette_cvd_report.txt`
 
 Legacy v1 figures (`fig01_*`) remain under `results/stage11_refined_construct_analysis/<run_id>/presentation_figures/`.
 

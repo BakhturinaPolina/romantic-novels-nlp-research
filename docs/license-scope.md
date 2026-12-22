@@ -1,6 +1,6 @@
 # License scope
 
-The [`LICENSE`](LICENSE) file is the MIT License for this repository’s original research code and accompanying documentation.
+The [`LICENSE`](../LICENSE) file is the MIT License for this repository’s original research code and accompanying documentation.
 
 It does **not** grant rights to redistribute:
 
@@ -10,4 +10,4 @@ It does **not** grant rights to redistribute:
 
 Derived analytical outputs included here, such as aggregate coefficients, topic labels, and sanitized construct tables, are provided for scientific inspection. They are not a license to reconstruct or republish the underlying literary works.
 
-Original novel texts and excerpt-level evidence are omitted. See [`DATA_AVAILABILITY.md`](DATA_AVAILABILITY.md).
+Original novel texts and excerpt-level evidence are omitted. See [data availability](data-availability.md).

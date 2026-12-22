@@ -1,6 +1,6 @@
 # Analysis reports
 
-Markdown design memos, methodology notes, and decision logs. See [`SCIENTIFIC_README.md`](../../SCIENTIFIC_README.md) for the current methods overview.
+Markdown design memos, methodology notes, and decision logs. See [`docs/research-methodology.md`](../../docs/research-methodology.md) for the current methods overview.
 
 | Folder | Contents |
 |--------|----------|

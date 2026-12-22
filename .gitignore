@@ -43,9 +43,11 @@ lean_topic_review/outputs/
 lean_topic_review/experiments/
 
 # HTML reports and HTML-specific assets
+# Markdown and figure documentation may live in docs/; HTML reports stay excluded.
 *.html
 *.htm
-docs/
+docs/**/*.html
+docs/**/*.htm
 
 # Local transfer bundles
 transfer_bundle/

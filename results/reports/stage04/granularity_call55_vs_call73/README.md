@@ -1,7 +1,7 @@
 # What granular topics add to hypothesis testing — call 73 (329) vs call 55 (117)
 
 **Date:** 2026-08-11
-**Question:** does the granular fit buy anything for H1–H6 (`SCIENTIFIC_README.md`) that the ~100-topic fit does not?
+**Question:** does the granular fit buy anything for H1–H6 (`docs/research-methodology.md`) that the ~100-topic fit does not?
 
 Both fits are `all-MiniLM-L12-v2` compare-fits over the **same 432,145-sentence** stratified fit sample in the same order, so everything below is computed on **document-level assignments**, not keyword overlap.
 

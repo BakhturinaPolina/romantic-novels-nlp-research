@@ -142,4 +142,4 @@ python -m src.stage09_category_mapping.stage1_theory_driven_categories.scripts.a
 ## See Also
 
 - [Stage 09 design memos](../../../results/reports/stage09/) — taxonomy notes present in this export
-- [Scientific overview](../../../SCIENTIFIC_README.md) — current methods summary
+- [Scientific overview](../../../docs/research-methodology.md) — current methods summary

@@ -91,4 +91,4 @@ python -m src.common.check_gpu_setup
 
 ## See Also
 
-- [Scientific overview](../../../SCIENTIFIC_README.md) — current methods summary. The older `results/reports/01_stage_reports/` path is not in this export.
+- [Scientific overview](../../../docs/research-methodology.md) — current methods summary. The older `results/reports/01_stage_reports/` path is not in this export.

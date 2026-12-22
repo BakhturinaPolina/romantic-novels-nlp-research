@@ -10,7 +10,7 @@ Reads ``final_compare/call_N/repr_stoplist_v2/`` outputs produced by
 - example topics per bucket, for manual reading
 
 Buckets are keyword proxies for the taxonomy axes used by H1-H6 in
-SCIENTIFIC_README.md; they are a coverage screen, not a classifier.
+docs/research-methodology.md; they are a coverage screen, not a classifier.
 """
 
 from __future__ import annotations

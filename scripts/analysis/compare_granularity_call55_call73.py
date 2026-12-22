@@ -25,7 +25,7 @@ LABELS = ROOT / (
 )
 OUT = ROOT / "results/reports/stage04/granularity_call55_vs_call73"
 
-# Lexicons for the Stage10 hypothesis axes (SCIENTIFIC_README H1-H6).
+# Lexicons for the Stage10 hypothesis axes (docs/research-methodology.md H1-H6).
 AXIS_LEXICON = {
     "H1 explicit sex (2.3/2.4/2.5)": (
         "cock thrust nipple orgasm clit pussy moan fucked fucking naked thrusting "

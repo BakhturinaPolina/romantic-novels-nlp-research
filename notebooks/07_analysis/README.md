@@ -1,6 +1,6 @@
 # Stage 10 Final Analysis Notebooks
 
-Nine notebooks answering the research questions and hypotheses in [`SCIENTIFIC_README.md`](../../SCIENTIFIC_README.md) from the final model, **call_49** (`v4_l12_granular_final_call49`, 348 topics, 16,000 books).
+Nine notebooks answering the research questions and hypotheses in [`docs/research-methodology.md`](../../docs/research-methodology.md) from the final model, **call_49** (`v4_l12_granular_final_call49`, 348 topics, 16,000 books).
 
 Config: [`configs/stage10/final_analysis.yaml`](../../configs/stage10/final_analysis.yaml). Statistics live in [`src/stage10_correlation_analysis/analysis/`](../../src/stage10_correlation_analysis/analysis/) so the notebooks stay readable; each section opens with plain-language markdown saying what is measured and why.
 

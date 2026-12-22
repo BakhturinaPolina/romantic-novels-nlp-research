@@ -111,7 +111,7 @@ def load_agreement(paths: PresentationPaths | None = None) -> pd.DataFrame:
                 "label": f"{k}/{n} ({100.0 * k / n:.0f}%)" if n else "—",
                 "result_level": "primary",
                 "confirmatory_or_exploratory": "methodological",
-                "table_source": str(table_path),
+                "table_source": str(table_path.resolve().relative_to(paths.root.resolve())),
             }
         )
     return pd.DataFrame(rows)

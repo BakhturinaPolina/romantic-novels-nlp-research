@@ -10,7 +10,7 @@
 |----------|-------------|
 | Provisional topic model | `results/experiments/stratified_minilm12v2_seed42_v2/final_compare/call_59/` |
 | Pretest corpus | 100 billionaire-romance novels (external project; logs not in repo) |
-| Pilot analysis corpus | ~368 topics on `paraphrase-MiniLM-L6-v2` (SCIENTIFIC_README, notebooks) |
+| Pilot analysis corpus | ~368 topics on `paraphrase-MiniLM-L6-v2` (`docs/research-methodology.md`, notebooks) |
 | Stage 09 taxonomy (frozen in code) | `src/stage09_category_mapping/stage1_theory_driven_categories/scripts/zeroshot_taxonomy_openrouter.py` → `TAXONOMY_NODES` |
 | Stage 08 labeling prompts | `src/stage08_llm_labeling/openrouter_experiments/core/generate_labels_openrouter.py` |
 | Macro-axis schema | `configs/stage09/theory_aligned_index_schema.yaml`, `results/reports/stage11/stage11_power_analysis_report.md` |
@@ -80,7 +80,7 @@ Automated keyword heuristics over `Representation` + snippet text — **provisio
 
 ### 3.1 Pretest (100 billionaire novels)
 
-Evidence in repo ([`stage03_bertopic_search_space_prior.md`](../stage03/stage03_bertopic_search_space_prior.md), SCIENTIFIC_README):
+Evidence in repo ([`stage03_bertopic_search_space_prior.md`](../stage03/stage03_bertopic_search_space_prior.md), [`docs/research-methodology.md`](../../../docs/research-methodology.md)):
 
 - Embedding shortlist and HDBSCAN priors tuned on **homogeneous billionaire subgenre**.
 - Pareto winner emphasized **coherence**; taxonomy and hypotheses built around **status/dominance** as backbone (`AX_status_dominance` = 6.1 + 6.4).
@@ -88,7 +88,7 @@ Evidence in repo ([`stage03_bertopic_search_space_prior.md`](../stage03/stage03_
 
 ### 3.2 Pilot labeling & mapping (~368 topics, MiniLM-L6-v2)
 
-From SCIENTIFIC_README / notebooks:
+From [`docs/research-methodology.md`](../../../docs/research-methodology.md) / notebooks:
 
 - 8 taxonomy groups, ~30 leaf nodes + `noise`.
 - 272 topics → Radway; 96 background/contextual.

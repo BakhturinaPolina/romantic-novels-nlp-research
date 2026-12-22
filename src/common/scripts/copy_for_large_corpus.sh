@@ -22,7 +22,7 @@ mkdir -p "$TARGET"
 cd "$PROJECT_ROOT"
 
 # --- Directories (full tree) ---
-for dir in src configs; do
+for dir in src configs docs; do
   if [[ -d "$dir" ]]; then
     echo "Copying $dir/ ..."
     mkdir -p "$TARGET/$dir"
@@ -33,7 +33,7 @@ for dir in src configs; do
 done
 
 # --- Single files at project root ---
-for f in Makefile requirements.txt .gitignore .env.example SCIENTIFIC_README.md README.md LICENSE; do
+for f in Makefile requirements.txt .gitignore .env.example README.md LICENSE; do
   if [[ -f "$f" ]]; then
     echo "Copying $f"
     cp -a "$f" "$TARGET/"
