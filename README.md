@@ -1,5 +1,7 @@
 # What Gets Read Is Not What Gets Loved
 
+**[Read the Interactive Research Report](https://bakhturinapolina.github.io/romantic-novels-nlp-research/)**
+
 This repository studies English-language romance novels and asks which narrative themes are associated with reader appreciation, and which with rating volume. Average star rating and rating count are treated as distinct outcomes: a book can be widely rated without being highly rated.
 
 ## Corpus and scope
